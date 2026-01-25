@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Mathematics"
+    },
+    {
+        "id": 2,
+        "name": "Computer Science"
+    },
+    {
+        "id": 3,
+        "name": "Physics"
+    },
+    {
+        "id": 4,
+        "name": "Programming"
+    },
+    {
+        "id": 5,
+        "name": "Algorithms"
+    },
+    {
+        "id": 6,
+        "name": "Statistics"
+    },
+    {
+        "id": 7,
+        "name": "Data Structures"
+    }
+]

@@ -5,7 +5,7 @@ class LoginUserUseCase:
         self.auth_service = auth_service
         self.current_user = None # Для декоратора логирования
 
-    @log_action
+    @log_action(action_description="Вход в систему")
     def execute(self, username, password):
         user = self.auth_service.authenticate(username, password)
         self.current_user = user # Устанавливаем для логов

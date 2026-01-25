@@ -1,0 +1,96 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password_hash": "123",
+        "full_name": "System Administrator",
+        "role": "Admin",
+        "needs_password_change": false
+    },
+    {
+        "id": 2,
+        "username": "teacher1",
+        "password_hash": "123",
+        "full_name": "John Doe",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            1,
+            2
+        ],
+        "assigned_groups": [
+            1,
+            2
+        ]
+    },
+    {
+        "id": 3,
+        "username": "teacher2",
+        "password_hash": "123",
+        "full_name": "Jane Smith",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            3,
+            4
+        ],
+        "assigned_groups": [
+            1,
+            3
+        ]
+    },
+    {
+        "id": 4,
+        "username": "student1",
+        "password_hash": "123",
+        "full_name": "Alice Smith",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 5,
+        "username": "student2",
+        "password_hash": "123",
+        "full_name": "Bob Johnson",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 6,
+        "username": "student3",
+        "password_hash": "123",
+        "full_name": "Charlie Brown",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 7,
+        "username": "student4",
+        "password_hash": "123",
+        "full_name": "Diana Prince",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 2
+    },
+    {
+        "id": 8,
+        "username": "student5",
+        "password_hash": "123",
+        "full_name": "Eve Wilson",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 2
+    },
+    {
+        "id": 9,
+        "username": "student6",
+        "password_hash": "253c2e786c2414dcaec8dbf11df515b5075371454b93a5687d24d96ddbf3b939",
+        "full_name": "Frank Miller",
+        "role": "Student",
+        "needs_password_change": true,
+        "group_id": 3
+    }
+]

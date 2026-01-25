@@ -1,9 +1,1353 @@
 [
     {
-        "student_id": "3",
-        "subject": "math1",
-        "grade": "98",
-        "teacher_id": 2,
-        "date": "2026-01-25"
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "77",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "73",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "72",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "68",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "34",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "32",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "17",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "30",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "65",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "62",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "58",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "60",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "77",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "73",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "72",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "31",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "68",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "62",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "58",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "60",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "49",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "47",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "11",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "25",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "77",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "25",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "73",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "25",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "25",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "72",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "25",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "68",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "65",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "100",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "100",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "100",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "100",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "100",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "90",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "88",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "85",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "19",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "85",
+        "teacher_id": 6,
+        "date": "2024-10-21"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "62",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "58",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "60",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "92",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "88",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "56",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "54",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "15",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "52",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "24",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "24",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "40",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "24",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "35",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "24",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "52",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "24",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "48",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "24",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "24",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "82",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "24",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "78",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "65",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "92",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "88",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "90",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "87",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "83",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "56",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "54",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "26",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "52",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "62",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "58",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "60",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "44",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "42",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "12",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "40",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "27",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "92",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "27",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "88",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "52",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "48",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "96",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "94",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "44",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "42",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "34",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "40",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "23",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "57",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "23",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "53",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "23",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "23",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "96",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "23",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "94",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "23",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "54",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "23",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "52",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "23",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "33",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "82",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "33",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "78",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "62",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "58",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "60",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "47",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "21",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "43",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "65",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "82",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "78",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "80",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "96",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "94",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "56",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "54",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "28",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "52",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "65",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "77",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "73",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "77",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "73",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "16",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "44",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "22",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "22",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "22",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "22",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "22",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "36",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "22",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "34",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "22",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "32",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "72",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "68",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "72",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "68",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "54",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "52",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "14",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "75",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "65",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "70",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "95",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "95",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "95",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "100",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "100",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "54",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "52",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "20",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-11"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "55",
+        "teacher_id": 6,
+        "date": "2024-09-11"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-09-18"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "45",
+        "teacher_id": 6,
+        "date": "2024-09-25"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "50",
+        "teacher_id": 6,
+        "date": "2024-10-02"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "67",
+        "teacher_id": 6,
+        "date": "2024-10-31"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "63",
+        "teacher_id": 6,
+        "date": "2024-11-03"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "65",
+        "teacher_id": 6,
+        "date": "2024-11-06"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "82",
+        "teacher_id": 6,
+        "date": "2024-12-10"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "78",
+        "teacher_id": 6,
+        "date": "2024-12-12"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "16",
+        "teacher_id": 6,
+        "date": "2024-09-21"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "14",
+        "teacher_id": 6,
+        "date": "2024-10-01"
+    },
+    {
+        "student_id": "18",
+        "subject": "Fundamentals of Artificial Intelligence and Intelligence Systems",
+        "grade": "12",
+        "teacher_id": 6,
+        "date": "2024-10-11"
     }
 ]

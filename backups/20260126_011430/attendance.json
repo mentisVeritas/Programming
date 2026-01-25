@@ -1,0 +1,26 @@
+[
+    {
+        "student_id": "3",
+        "date": "2026-01-25",
+        "status": "Present",
+        "teacher_id": 2
+    },
+    {
+        "student_id": "3",
+        "date": "2026-01-23",
+        "status": "Absent",
+        "teacher_id": 2
+    },
+    {
+        "student_id": "3",
+        "date": "2026-12-1",
+        "status": "Absent",
+        "teacher_id": 2
+    },
+    {
+        "student_id": "3",
+        "date": "2026-1-25",
+        "status": "Present",
+        "teacher_id": 2
+    }
+]

@@ -1,0 +1,128 @@
+[
+    {
+        "student_id": "4",
+        "subject": "Mathematics",
+        "grade": "85",
+        "teacher_id": 2,
+        "date": "2024-01-10"
+    },
+    {
+        "student_id": "4",
+        "subject": "Computer Science",
+        "grade": "92",
+        "teacher_id": 2,
+        "date": "2024-01-12"
+    },
+    {
+        "student_id": "4",
+        "subject": "Mathematics",
+        "grade": "88",
+        "teacher_id": 2,
+        "date": "2024-01-18"
+    },
+    {
+        "student_id": "4",
+        "subject": "Computer Science",
+        "grade": "95",
+        "teacher_id": 2,
+        "date": "2024-01-20"
+    },
+    {
+        "student_id": "5",
+        "subject": "Mathematics",
+        "grade": "75",
+        "teacher_id": 2,
+        "date": "2024-01-10"
+    },
+    {
+        "student_id": "5",
+        "subject": "Computer Science",
+        "grade": "78",
+        "teacher_id": 2,
+        "date": "2024-01-12"
+    },
+    {
+        "student_id": "5",
+        "subject": "Mathematics",
+        "grade": "72",
+        "teacher_id": 2,
+        "date": "2024-01-18"
+    },
+    {
+        "student_id": "5",
+        "subject": "Computer Science",
+        "grade": "80",
+        "teacher_id": 2,
+        "date": "2024-01-20"
+    },
+    {
+        "student_id": "6",
+        "subject": "Mathematics",
+        "grade": "95",
+        "teacher_id": 2,
+        "date": "2024-01-10"
+    },
+    {
+        "student_id": "6",
+        "subject": "Computer Science",
+        "grade": "98",
+        "teacher_id": 2,
+        "date": "2024-01-12"
+    },
+    {
+        "student_id": "6",
+        "subject": "Mathematics",
+        "grade": "97",
+        "teacher_id": 2,
+        "date": "2024-01-18"
+    },
+    {
+        "student_id": "6",
+        "subject": "Computer Science",
+        "grade": "99",
+        "teacher_id": 2,
+        "date": "2024-01-20"
+    },
+    {
+        "student_id": "7",
+        "subject": "Physics",
+        "grade": "82",
+        "teacher_id": 3,
+        "date": "2024-01-11"
+    },
+    {
+        "student_id": "7",
+        "subject": "Programming",
+        "grade": "85",
+        "teacher_id": 3,
+        "date": "2024-01-13"
+    },
+    {
+        "student_id": "7",
+        "subject": "Physics",
+        "grade": "88",
+        "teacher_id": 3,
+        "date": "2024-01-19"
+    },
+    {
+        "student_id": "8",
+        "subject": "Physics",
+        "grade": "65",
+        "teacher_id": 3,
+        "date": "2024-01-11"
+    },
+    {
+        "student_id": "8",
+        "subject": "Programming",
+        "grade": "70",
+        "teacher_id": 3,
+        "date": "2024-01-13"
+    },
+    {
+        "student_id": "8",
+        "subject": "Physics",
+        "grade": "68",
+        "teacher_id": 3,
+        "date": "2024-01-19"
+    }
+]

@@ -2,12 +2,13 @@
 class MenuRenderer:
     @staticmethod
     def show_main_menu(user):
-        print(f"\n" + "="*30)
-        print(f"  MAIN MENU - {user.role.upper()}")
-        print("="*30)
-        print(f"Logged in as: {user.full_name}")
-        print("-" * 30)
-        print(f"1. Enter {user.role} Workspace") # Одна кнопка для входа в профиль
-        print("0. Logout")
-        print("E. Exit Program")
-        print("-" * 30)
+        from ui.console_io import ConsoleIO
+        role_names = {"Admin": "Администратор", "Teacher": "Учитель", "Student": "Студент"}
+        role_name = role_names.get(user.role, user.role)
+        ConsoleIO.show_header(f"║ ГЛАВНОЕ МЕНЮ - {role_name.upper()} ║")
+        print(f"Вход выполнен как: {user.full_name}")
+        print("-" * 50)
+        print(f"1. Войти в рабочую область {role_name.lower()}а")
+        print("0. Выйти")
+        print("E. Завершить программу")
+        print("-" * 50)

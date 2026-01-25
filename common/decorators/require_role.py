@@ -18,8 +18,11 @@ def require_role(allowed_roles):
                 user = args[0].current_user
 
             if not user or user.role not in allowed_roles:
-                found_role = user.role if user else "Guest"
-                raise AccessDeniedError(f"Access denied for role: {found_role}. Required: {allowed_roles}")
+                found_role = user.role if user else "Гость"
+                role_names = {"Admin": "Администратор", "Teacher": "Учитель", "Student": "Студент"}
+                found_role_name = role_names.get(found_role, found_role)
+                required_roles = [role_names.get(r, r) for r in allowed_roles]
+                raise AccessDeniedError(f"Доступ запрещен для роли: {found_role_name}. Требуется: {', '.join(required_roles)}")
 
             return func(*args, **kwargs)
 

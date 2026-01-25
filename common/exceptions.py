@@ -8,7 +8,9 @@ class AuthenticationError(AppError):
 
 class AccessDeniedError(AppError):
     """Ошибка доступа (нет прав)"""
-    pass
+    def __init__(self, message="Доступ запрещен"):
+        self.message = message
+        super().__init__(self.message)
 
 class EntityNotFoundError(AppError):
     """Когда что-то не нашли в базе (юзера или оценку)"""

@@ -1,0 +1,23 @@
+[
+    {
+        "student_id": "3",
+        "subject": "math1",
+        "grade": "98",
+        "teacher_id": 2,
+        "date": "2026-01-25"
+    },
+    {
+        "student_id": "3",
+        "subject": "programming",
+        "grade": "99.99999",
+        "teacher_id": 2,
+        "date": "2026-01-25"
+    },
+    {
+        "student_id": "3",
+        "subject": "programming",
+        "grade": "100",
+        "teacher_id": 2,
+        "date": "2026-01-25"
+    }
+]

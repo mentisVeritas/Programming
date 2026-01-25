@@ -10,7 +10,13 @@ class AttendanceRepository:
         if not os.path.exists(self.file_path): return []
         with open(self.file_path, "r", encoding="utf-8") as f:
             data = json.load(f)
-            return [AttendanceRecord(**item) for item in data]
+            records = []
+            for item in data:
+                # Для обратной совместимости: если teacher_id нет, используем None
+                if 'teacher_id' not in item:
+                    item['teacher_id'] = None
+                records.append(AttendanceRecord(**item))
+            return records
 
     def add(self, record):
         records = self.get_all()

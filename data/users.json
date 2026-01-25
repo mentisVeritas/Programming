@@ -2,22 +2,323 @@
     {
         "id": 1,
         "username": "admin",
-        "password": "123",
+        "password_hash": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
         "full_name": "System Administrator",
-        "role": "Admin"
+        "role": "Admin",
+        "needs_password_change": false
     },
     {
         "id": 2,
-        "username": "teacher1",
-        "password": "123",
-        "full_name": "John Doe",
-        "role": "Teacher"
+        "username": "azam_digital",
+        "password_hash": "123",
+        "full_name": "Azamjon Abdullayev",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            4
+        ],
+        "assigned_groups": [
+            1
+        ]
     },
     {
         "id": 3,
-        "username": "student1",
-        "password": "123",
-        "full_name": "Alice Smith",
-        "role": "Student"
+        "username": "davron_history",
+        "password_hash": "123",
+        "full_name": "Davronbek Olimjonov",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            7
+        ],
+        "assigned_groups": [
+            1
+        ]
+    },
+    {
+        "id": 4,
+        "username": "doston_lecture",
+        "password_hash": "123",
+        "full_name": "Dostonbek Abdumajidov",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            6
+        ],
+        "assigned_groups": [
+            1
+        ]
+    },
+    {
+        "id": 5,
+        "username": "lochin_bigdata",
+        "password_hash": "123",
+        "full_name": "Lochinbek Uzoqov",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            1
+        ],
+        "assigned_groups": [
+            1
+        ]
+    },
+    {
+        "id": 6,
+        "username": "muhammad_ai",
+        "password_hash": "123",
+        "full_name": "Muxammadjon Xolmirzayev",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            3
+        ],
+        "assigned_groups": [
+            1
+        ]
+    },
+    {
+        "id": 7,
+        "username": "nosir_english",
+        "password_hash": "123",
+        "full_name": "Nosirjon Sobirov",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            2
+        ],
+        "assigned_groups": [
+            1
+        ]
+    },
+    {
+        "id": 8,
+        "username": "sanjar_practice",
+        "password_hash": "123",
+        "full_name": "Sanjar Shukurov",
+        "role": "Teacher",
+        "needs_password_change": false,
+        "assigned_subjects": [
+            5
+        ],
+        "assigned_groups": [
+            1
+        ]
+    },
+    {
+        "id": 11,
+        "username": "azizbek_abd",
+        "password_hash": "123",
+        "full_name": "Abdusalamov Azizbek",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 12,
+        "username": "guli_ana",
+        "password_hash": "123",
+        "full_name": "Anasova Guli",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 13,
+        "username": "shaxrizo_ash",
+        "password_hash": "123",
+        "full_name": "Ashirova Shaxrizoda",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 14,
+        "username": "sanjarbe_bah",
+        "password_hash": "123",
+        "full_name": "Bahrombekov Sanjarbek",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 15,
+        "username": "boburjon_erg",
+        "password_hash": "123",
+        "full_name": "Ergashboyev Boburjon",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 16,
+        "username": "ravshanb_imo",
+        "password_hash": "123",
+        "full_name": "Imomnazarov Ravshanbek",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 17,
+        "username": "abdurahm_izz",
+        "password_hash": "123",
+        "full_name": "Izzatov Abdurahmon",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 18,
+        "username": "siddiq_kar",
+        "password_hash": "123",
+        "full_name": "Karimov Siddiq",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 19,
+        "username": "begzad_ken",
+        "password_hash": "123",
+        "full_name": "Kenesbaev Begzad",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 20,
+        "username": "shavkat_kur",
+        "password_hash": "123",
+        "full_name": "Kurbanov Shavkat",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 21,
+        "username": "nodirbek_lut",
+        "password_hash": "123",
+        "full_name": "Lutfullayev Nodirbek",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 22,
+        "username": "samir_mar",
+        "password_hash": "123",
+        "full_name": "Mardonkulov Samir",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 23,
+        "username": "muslima_mir",
+        "password_hash": "123",
+        "full_name": "Mirzakirova Muslima",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 24,
+        "username": "demir_ora",
+        "password_hash": "123",
+        "full_name": "Oralbayev Demir",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 25,
+        "username": "bahodir_qah",
+        "password_hash": "123",
+        "full_name": "Qahhoraliyev Bahodir",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 26,
+        "username": "fariza_rax",
+        "password_hash": "123",
+        "full_name": "Raxman Fariza",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 27,
+        "username": "matmurod_sal",
+        "password_hash": "123",
+        "full_name": "Salimov Matmurod",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 28,
+        "username": "nurmuham_sam",
+        "password_hash": "123",
+        "full_name": "Samatov Nurmuhammadjon",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 29,
+        "username": "ruslan_say",
+        "password_hash": "123",
+        "full_name": "Sayfullayev Ruslan",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 30,
+        "username": "sarbinaz_sey",
+        "password_hash": "123",
+        "full_name": "Seydametova Sarbinaz",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 31,
+        "username": "abdulvos_toj",
+        "password_hash": "123",
+        "full_name": "Tojiboyev Abdulvosid",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 32,
+        "username": "ozodbek_tos",
+        "password_hash": "123",
+        "full_name": "Toshpulatov Ozodbek",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 33,
+        "username": "muxammad_xai",
+        "password_hash": "123",
+        "full_name": "Xaitbayev Muxammadali",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
+    },
+    {
+        "id": 34,
+        "username": "muhammad_yoq",
+        "password_hash": "123",
+        "full_name": "Yoqubjonov Muhammad",
+        "role": "Student",
+        "needs_password_change": false,
+        "group_id": 1
     }
 ]

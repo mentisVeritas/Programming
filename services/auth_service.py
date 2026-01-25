@@ -20,4 +20,4 @@ class AuthService:
             return user
 
         # Если не нашли или пароль не совпал — кидаем кастомную ошибку
-        raise AuthenticationError("Invalid username or password!")
+        raise AuthenticationError("Неверное имя пользователя или пароль!")

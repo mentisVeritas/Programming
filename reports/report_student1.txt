@@ -1,0 +1,7 @@
+STUDENT PROGRESS REPORT
+==============================
+Student: Alice Smith
+Average Grade: 0.00
+Attendance: 100.0%
+------------------------------
+Detailed Grades:
