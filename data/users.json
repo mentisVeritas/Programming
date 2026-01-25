@@ -1,1 +1,23 @@
-[]
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "123",
+        "full_name": "System Administrator",
+        "role": "Admin"
+    },
+    {
+        "id": 2,
+        "username": "teacher1",
+        "password": "123",
+        "full_name": "John Doe",
+        "role": "Teacher"
+    },
+    {
+        "id": 3,
+        "username": "student1",
+        "password": "123",
+        "full_name": "Alice Smith",
+        "role": "Student"
+    }
+]
