@@ -14,6 +14,14 @@ class UserRepository:
         with open(self.file_path, "r", encoding="utf-8") as f:
             return json.load(f)
 
+    def get_by_id(self, user_id):
+        users = self.get_all()
+        for u in users:
+            # Сравниваем как строки, так как ввод из консоли всегда строка
+            if str(u.id) == str(user_id):
+                return u
+        return None
+
     def get_all(self):
         raw_data = self._load_raw_data()
         users = []

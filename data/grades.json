@@ -1,1 +1,9 @@
-[]
+[
+    {
+        "student_id": "3",
+        "subject": "math1",
+        "grade": "98",
+        "teacher_id": 2,
+        "date": "2026-01-25"
+    }
+]

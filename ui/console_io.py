@@ -1,13 +1,26 @@
 import os
 
+
 class ConsoleIO:
     @staticmethod
     def clear_screen():
-        os.system('cls' if os.name == 'nt' else 'clear')
+        # Если мы в среде, где TERM не задан, просто печатаем пустые строки
+        if os.name != 'nt' and os.getenv('TERM') is None:
+            print("\n" * 50)
+            return
+
+        try:
+            os.system('cls' if os.name == 'nt' else 'clear')
+        except Exception:
+            # Если всё же произошла ошибка, просто пропускаем
+            print("\n" * 50)
 
     @staticmethod
     def get_input(prompt):
-        return input(f"\n{prompt}: ").strip()
+        try:
+            return input(f"\n{prompt}: ").strip()
+        except EOFError:
+            return "E"  # Если нажато Ctrl+D, выходим
 
     @staticmethod
     def show_message(message):
@@ -19,6 +32,6 @@ class ConsoleIO:
 
     @staticmethod
     def show_header(title):
-        print("="*30)
+        print("\n" + "=" * 30)
         print(f"  {title.upper()}")
-        print("="*30)
+        print("=" * 30)
