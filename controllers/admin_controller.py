@@ -919,10 +919,6 @@ class AdminController:
                 print("\n1. Добавить предмет в учебный план")
                 print("2. Удалить предмет из учебного плана")
                 print("0. Назад")
-                print()  # Пустая строка перед вводом
-                
-                import sys
-                sys.stdout.flush()  # Принудительный вывод перед вводом
                 
                 choice = ConsoleIO.get_input("Выберите опцию")
                 

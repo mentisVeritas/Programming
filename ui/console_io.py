@@ -31,7 +31,6 @@ class ConsoleIO:
         print("\n" + "═" * 50)
         print(f"{color}║ {title.upper():^46} ║{reset}")
         print("═" * 50)
-        sys.stdout.flush()  # Принудительный вывод
 
     @staticmethod
     def show_status(message, status_type="info"):
@@ -49,7 +48,6 @@ class ConsoleIO:
         color_code = color if ConsoleIO._colors_enabled else ""
         
         print(f"\n{color_code}{prefix}{reset} {message}")
-        sys.stdout.flush()  # Принудительный вывод статуса
 
     @staticmethod
     def show_message(message):
@@ -65,7 +63,6 @@ class ConsoleIO:
     def show_warning(message):
         """Показывает предупреждение"""
         ConsoleIO.show_status(message, "warn")
-        sys.stdout.flush()  # Принудительный вывод
 
     @staticmethod
     def show_critical(message):
@@ -93,7 +90,6 @@ class ConsoleIO:
         """Рисует ровную таблицу любой ширины с поддержкой подсветки строк"""
         if not data:
             print("\n   --- Записи не найдены ---")
-            sys.stdout.flush()
             return
 
         # Вычисляем ширину колонок
@@ -124,7 +120,6 @@ class ConsoleIO:
             else:
                 print(row_str)
         print(sep)
-        sys.stdout.flush()  # Принудительный вывод таблицы
 
     @staticmethod
     def draw_progress_bar(value, max_value=100, length=20, label=""):
