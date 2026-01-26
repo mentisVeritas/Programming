@@ -204,8 +204,8 @@ class AdminController:
             if self.group_repo:
                 groups = self.group_repo.get_all()
                 if groups:
-                    headers = ["ID: Название", "Название группы"]
-                    data = [[f"{g.id}: {g.name}", g.name] for g in groups]
+                    headers = ["ID", "Название группы"]
+                    data = [[g.id, g.name] for g in groups]
                     ConsoleIO.draw_table(headers, data)
                     group_input = ConsoleIO.get_input("Введите ID группы (или нажмите Enter, чтобы пропустить)")
                     if group_input and group_input.isdigit():
@@ -349,8 +349,8 @@ class AdminController:
                     current_group = self.group_repo.get_by_id(user.group_id)
                     if current_group:
                         print(f"\nТекущая группа:")
-                        headers = ["ID: Название", "Название"]
-                        data = [[f"{current_group.id}: {current_group.name}", current_group.name]]
+                        headers = ["ID", "Название"]
+                        data = [[current_group.id, current_group.name]]
                         ConsoleIO.draw_table(headers, data)
                     else:
                         print(f"\nТекущая группа: Не назначена (ID {user.group_id} не найден)")
@@ -363,8 +363,8 @@ class AdminController:
                     groups = self.group_repo.get_all()
                     if groups:
                         print("\nДоступные группы:")
-                        headers = ["ID: Название", "Название"]
-                        data = [[f"{g.id}: {g.name}", g.name] for g in groups]
+                        headers = ["ID", "Название"]
+                        data = [[g.id, g.name] for g in groups]
                         ConsoleIO.draw_table(headers, data)
                         group_input = ConsoleIO.get_input("Введите новый ID группы (или Enter, чтобы убрать группу)")
                         if group_input:
@@ -401,9 +401,9 @@ class AdminController:
                     for group_id in user.assigned_groups:
                         group = self.group_repo.get_by_id(group_id)
                         if group:
-                            current_groups_data.append([f"{group.id}: {group.name}", group.name])
+                            current_groups_data.append([group.id, group.name])
                     if current_groups_data:
-                        headers = ["ID: Название", "Название"]
+                        headers = ["ID", "Название"]
                         ConsoleIO.draw_table(headers, current_groups_data)
                 else:
                     print("\nТекущие группы: Нет")
@@ -419,8 +419,8 @@ class AdminController:
                         available_groups = [g for g in groups if g.id not in (user.assigned_groups or [])]
                         if available_groups:
                             print("\nДоступные группы для добавления:")
-                            headers = ["ID: Название", "Название"]
-                            data = [[f"{g.id}: {g.name}", g.name] for g in available_groups]
+                            headers = ["ID", "Название"]
+                            data = [[g.id, g.name] for g in available_groups]
                             ConsoleIO.draw_table(headers, data)
                             group_id_input = ConsoleIO.get_input("Введите ID группы для добавления")
                             if group_id_input and group_id_input.isdigit():
@@ -446,9 +446,9 @@ class AdminController:
                             for group_id in user.assigned_groups:
                                 group = self.group_repo.get_by_id(group_id)
                                 if group:
-                                    groups_to_remove.append([f"{group.id}: {group.name}", group.name])
+                                    groups_to_remove.append([group.id, group.name])
                             if groups_to_remove:
-                                headers = ["ID: Название", "Название"]
+                                headers = ["ID", "Название"]
                                 ConsoleIO.draw_table(headers, groups_to_remove)
                                 group_id_input = ConsoleIO.get_input("Введите ID группы для удаления")
                                 if group_id_input and group_id_input.isdigit():
@@ -470,9 +470,9 @@ class AdminController:
                     for subject_id in user.assigned_subjects:
                         subject = self.subject_repo.get_by_id(subject_id)
                         if subject:
-                            current_subjects_data.append([f"{subject.id}: {subject.name}", subject.name])
+                            current_subjects_data.append([subject.id, subject.name])
                     if current_subjects_data:
-                        headers = ["ID: Название", "Название"]
+                        headers = ["ID", "Название"]
                         ConsoleIO.draw_table(headers, current_subjects_data)
                 else:
                     print("\nТекущие предметы: Нет")
@@ -488,8 +488,8 @@ class AdminController:
                         available_subjects = [s for s in subjects if s.id not in (user.assigned_subjects or [])]
                         if available_subjects:
                             print("\nДоступные предметы для добавления:")
-                            headers = ["ID: Название", "Название"]
-                            data = [[f"{s.id}: {s.name}", s.name] for s in available_subjects]
+                            headers = ["ID", "Название"]
+                            data = [[s.id, s.name] for s in available_subjects]
                             ConsoleIO.draw_table(headers, data)
                             subject_id_input = ConsoleIO.get_input("Введите ID предмета для добавления")
                             if subject_id_input and subject_id_input.isdigit():
@@ -515,9 +515,9 @@ class AdminController:
                             for subject_id in user.assigned_subjects:
                                 subject = self.subject_repo.get_by_id(subject_id)
                                 if subject:
-                                    subjects_to_remove.append([f"{subject.id}: {subject.name}", subject.name])
+                                    subjects_to_remove.append([subject.id, subject.name])
                             if subjects_to_remove:
-                                headers = ["ID: Название", "Название"]
+                                headers = ["ID", "Название"]
                                 ConsoleIO.draw_table(headers, subjects_to_remove)
                                 subject_id_input = ConsoleIO.get_input("Введите ID предмета для удаления")
                                 if subject_id_input and subject_id_input.isdigit():
@@ -736,11 +736,11 @@ class AdminController:
             if choice == "1":
                 groups = self.group_repo.get_all()
                 if groups:
-                    headers = ["ID: Название", "Название", "Предметов в плане"]
+                    headers = ["ID", "Название", "Предметов в плане"]
                     data = []
                     for g in groups:
                         subject_count = len(g.curriculum_subject_ids)
-                        data.append([f"{g.id}: {g.name}", g.name, f"{subject_count} предметов"])
+                        data.append([g.id, g.name, f"{subject_count} предметов"])
                     ConsoleIO.draw_table(headers, data)
                 else:
                     ConsoleIO.show_warning("Группы не найдены.")
@@ -760,8 +760,8 @@ class AdminController:
             elif choice == "3":
                 groups = self.group_repo.get_all()
                 if groups:
-                    headers = ["ID: Название", "Название"]
-                    data = [[f"{g.id}: {g.name}", g.name] for g in groups]
+                    headers = ["ID", "Название"]
+                    data = [[g.id, g.name] for g in groups]
                     ConsoleIO.draw_table(headers, data)
                     group_id = ConsoleIO.get_input("Введите ID группы для удаления")
                     
@@ -805,8 +805,8 @@ class AdminController:
             if choice == "1":
                 subjects = self.subject_repo.get_all()
                 if subjects:
-                    headers = ["ID: Название", "Название"]
-                    data = [[f"{s.id}: {s.name}", s.name] for s in subjects]
+                    headers = ["ID", "Название"]
+                    data = [[s.id, s.name] for s in subjects]
                     ConsoleIO.draw_table(headers, data)
                 else:
                     ConsoleIO.show_warning("Предметы не найдены.")
@@ -826,8 +826,8 @@ class AdminController:
             elif choice == "3":
                 subjects = self.subject_repo.get_all()
                 if subjects:
-                    headers = ["ID: Название", "Название"]
-                    data = [[f"{s.id}: {s.name}", s.name] for s in subjects]
+                    headers = ["ID", "Название"]
+                    data = [[s.id, s.name] for s in subjects]
                     ConsoleIO.draw_table(headers, data)
                     subject_id = ConsoleIO.get_input("Введите ID предмета для удаления")
                     
@@ -860,8 +860,6 @@ class AdminController:
             input("Нажмите Enter...")
             return
 
-        ConsoleIO.show_header("Управление учебными планами")
-        
         # Выбор группы
         groups = self.group_repo.get_all()
         if not groups:
@@ -869,126 +867,141 @@ class AdminController:
             input("Нажмите Enter...")
             return
 
-        headers = ["ID: Название", "Название"]
-        data = [[f"{g.id}: {g.name}", g.name] for g in groups]
-        ConsoleIO.draw_table(headers, data)
-        
-        group_id = ConsoleIO.get_input("Выберите ID группы")
-        
-        # Валидация: проверка существования группы
-        if not group_id or not group_id.isdigit():
-            ConsoleIO.show_error("Неверный ID группы. Пожалуйста, введите число.")
-            input("Нажмите Enter...")
-            return
-        
-        group = self.group_repo.get_by_id(group_id)
-        
-        if not group:
-            ConsoleIO.show_error(f"Группа с ID {group_id} не существует!")
-            groups_list = ", ".join([f"{g.id}: {g.name}" for g in groups])
-            ConsoleIO.show_status(f"Доступные группы: {groups_list}", "info")
-            input("Нажмите Enter...")
-            return
-
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header(f"Учебный план для группы: {group.name}")
+            ConsoleIO.show_header("Управление учебными планами")
             
-            # Показываем текущие предметы в плане
-            current_subjects = []
-            all_subjects = self.subject_repo.get_all()
-            for subj_id in group.curriculum_subject_ids:
-                subj = self.subject_repo.get_by_id(subj_id)
-                if subj:
-                    current_subjects.append(subj)
+            headers = ["ID", "Название"]
+            data = [[g.id, g.name] for g in groups]
+            ConsoleIO.draw_table(headers, data)
             
-            if current_subjects:
-                print("\nТекущие предметы в учебном плане:")
-                headers = ["ID: Название", "Название"]
-                data = [[f"{s.id}: {s.name}", s.name] for s in current_subjects]
-                ConsoleIO.draw_table(headers, data)
-            else:
-                ConsoleIO.show_warning("В учебном плане пока нет предметов.")
+            group_id = ConsoleIO.get_input("Выберите ID группы (или '0' для возврата)")
             
-            print("\n1. Добавить предмет в учебный план")
-            print("2. Удалить предмет из учебного плана")
-            print("0. Назад")
-            
-            choice = ConsoleIO.get_input("Выберите опцию")
-            
-            if choice == "1":
-                # Показываем все доступные предметы
-                available_subjects = [s for s in all_subjects if s.id not in group.curriculum_subject_ids]
-                if available_subjects:
-                    headers = ["ID: Название", "Название"]
-                    data = [[f"{s.id}: {s.name}", s.name] for s in available_subjects]
-                    ConsoleIO.draw_table(headers, data)
-                    subject_id = ConsoleIO.get_input("Введите ID предмета для добавления")
-                    
-                    # Валидация: проверка существования предмета
-                    if subject_id and subject_id.isdigit():
-                        subject_id_int = int(subject_id)
-                        subject_to_add = self.subject_repo.get_by_id(subject_id_int)
-                        
-                        if not subject_to_add:
-                            ConsoleIO.show_error(f"Предмет с ID {subject_id} не существует!")
-                            subjects_list = ", ".join([f"{s.id}: {s.name}" for s in available_subjects])
-                            ConsoleIO.show_status(f"Доступные предметы: {subjects_list}", "info")
-                            input("Нажмите Enter...")
-                            continue
-                        
-                        if subject_id_int not in group.curriculum_subject_ids:
-                            group.curriculum_subject_ids.append(subject_id_int)
-                            self.group_repo.update(group)
-                            ConsoleIO.show_message(f"Предмет '{subject_to_add.name}' добавлен в учебный план.")
-                        else:
-                            ConsoleIO.show_error("Предмет уже в учебном плане.")
-                    else:
-                        ConsoleIO.show_error("Неверный ID предмета. Пожалуйста, введите число.")
-                else:
-                    ConsoleIO.show_warning("Нет доступных предметов для добавления.")
-                input("Нажмите Enter...")
-            
-            elif choice == "2":
-                if current_subjects:
-                    headers = ["ID: Название", "Название"]
-                    data = [[f"{s.id}: {s.name}", s.name] for s in current_subjects]
-                    ConsoleIO.draw_table(headers, data)
-                    subject_id = ConsoleIO.get_input("Введите ID предмета для удаления")
-                    
-                    # Валидация: проверка существования предмета в curriculum
-                    if subject_id and subject_id.isdigit():
-                        subject_id_int = int(subject_id)
-                        subject_to_remove = self.subject_repo.get_by_id(subject_id_int)
-                        
-                        if not subject_to_remove:
-                            ConsoleIO.show_error(f"Предмет с ID {subject_id} не существует!")
-                            subjects_list = ", ".join([f"{s.id}: {s.name}" for s in current_subjects])
-                            ConsoleIO.show_status(f"Доступные предметы в учебном плане: {subjects_list}", "info")
-                            input("Нажмите Enter...")
-                            continue
-                        
-                        if subject_id_int in group.curriculum_subject_ids:
-                            group.curriculum_subject_ids.remove(subject_id_int)
-                            self.group_repo.update(group)
-                            ConsoleIO.show_message(f"Предмет '{subject_to_remove.name}' удален из учебного плана.")
-                        else:
-                            ConsoleIO.show_error(f"Предмет с ID {subject_id} не входит в учебный план этой группы.")
-                            current_subjects_names = []
-                            for subj_id in group.curriculum_subject_ids:
-                                subj = self.subject_repo.get_by_id(subj_id)
-                                if subj:
-                                    current_subjects_names.append(f"{subj.id}: {subj.name}")
-                            subjects_list = ", ".join(current_subjects_names) if current_subjects_names else "нет"
-                            ConsoleIO.show_status(f"Текущие предметы в учебном плане: {subjects_list}", "info")
-                    else:
-                        ConsoleIO.show_error("Неверный ID предмета. Пожалуйста, введите число.")
-                else:
-                    ConsoleIO.show_warning("Нет предметов для удаления.")
-                input("Нажмите Enter...")
-            
-            elif choice == "0":
+            if group_id == "0":
                 break
+            
+            # Валидация: проверка существования группы
+            if not group_id or not group_id.isdigit():
+                ConsoleIO.show_error("Неверный ID группы. Пожалуйста, введите число.")
+                input("Нажмите Enter...")
+                continue
+            
+            group = self.group_repo.get_by_id(group_id)
+            
+            if not group:
+                ConsoleIO.show_error(f"Группа с ID {group_id} не существует!")
+                groups_list = ", ".join([f"{g.id}: {g.name}" for g in groups])
+                ConsoleIO.show_status(f"Доступные группы: {groups_list}", "info")
+                input("Нажмите Enter...")
+                continue
+
+            # Управление учебным планом для выбранной группы
+            while True:
+                ConsoleIO.clear_screen()
+                ConsoleIO.show_header(f"Учебный план для группы: {group.name}")
+                
+                # Показываем текущие предметы в плане
+                current_subjects = []
+                all_subjects = self.subject_repo.get_all()
+                for subj_id in group.curriculum_subject_ids:
+                    subj = self.subject_repo.get_by_id(subj_id)
+                    if subj:
+                        current_subjects.append(subj)
+                
+                if current_subjects:
+                    print("\nТекущие предметы в учебном плане:")
+                    headers = ["ID", "Название"]
+                    data = [[s.id, s.name] for s in current_subjects]
+                    ConsoleIO.draw_table(headers, data)
+                else:
+                    ConsoleIO.show_warning("В учебном плане пока нет предметов.")
+                
+                print("\n1. Добавить предмет в учебный план")
+                print("2. Удалить предмет из учебного плана")
+                print("0. Назад")
+                print()  # Пустая строка перед вводом
+                
+                import sys
+                sys.stdout.flush()  # Принудительный вывод перед вводом
+                
+                choice = ConsoleIO.get_input("Выберите опцию")
+                
+                if choice == "1":
+                    # Показываем все доступные предметы (которые еще не в плане)
+                    available_subjects = [s for s in all_subjects if s.id not in group.curriculum_subject_ids]
+                    if available_subjects:
+                        ConsoleIO.clear_screen()
+                        ConsoleIO.show_header("Добавление предмета в учебный план")
+                        print("\nДоступные предметы для добавления:")
+                        headers = ["ID", "Название"]
+                        data = [[s.id, s.name] for s in available_subjects]
+                        ConsoleIO.draw_table(headers, data)
+                        subject_id = ConsoleIO.get_input("Введите ID предмета для добавления")
+                        
+                        # Валидация: проверка существования предмета
+                        if subject_id and subject_id.isdigit():
+                            subject_id_int = int(subject_id)
+                            subject_to_add = self.subject_repo.get_by_id(subject_id_int)
+                            
+                            if not subject_to_add:
+                                ConsoleIO.show_error(f"Предмет с ID {subject_id} не существует!")
+                                subjects_list = ", ".join([f"{s.id}: {s.name}" for s in available_subjects])
+                                ConsoleIO.show_status(f"Доступные предметы: {subjects_list}", "info")
+                                input("Нажмите Enter...")
+                                continue
+                            
+                            if subject_id_int not in group.curriculum_subject_ids:
+                                group.curriculum_subject_ids.append(subject_id_int)
+                                self.group_repo.update(group)
+                                ConsoleIO.show_message(f"Предмет '{subject_to_add.name}' добавлен в учебный план.")
+                            else:
+                                ConsoleIO.show_error("Предмет уже в учебном плане.")
+                        else:
+                            ConsoleIO.show_error("Неверный ID предмета. Пожалуйста, введите число.")
+                    else:
+                        ConsoleIO.show_warning("Нет доступных предметов для добавления.")
+                    input("Нажмите Enter...")
+                
+                elif choice == "2":
+                    if current_subjects:
+                        headers = ["ID", "Название"]
+                        data = [[s.id, s.name] for s in current_subjects]
+                        ConsoleIO.draw_table(headers, data)
+                        subject_id = ConsoleIO.get_input("Введите ID предмета для удаления")
+                        
+                        # Валидация: проверка существования предмета в curriculum
+                        if subject_id and subject_id.isdigit():
+                            subject_id_int = int(subject_id)
+                            subject_to_remove = self.subject_repo.get_by_id(subject_id_int)
+                            
+                            if not subject_to_remove:
+                                ConsoleIO.show_error(f"Предмет с ID {subject_id} не существует!")
+                                subjects_list = ", ".join([f"{s.id}: {s.name}" for s in current_subjects])
+                                ConsoleIO.show_status(f"Доступные предметы в учебном плане: {subjects_list}", "info")
+                                input("Нажмите Enter...")
+                                continue
+                            
+                            if subject_id_int in group.curriculum_subject_ids:
+                                group.curriculum_subject_ids.remove(subject_id_int)
+                                self.group_repo.update(group)
+                                ConsoleIO.show_message(f"Предмет '{subject_to_remove.name}' удален из учебного плана.")
+                            else:
+                                ConsoleIO.show_error(f"Предмет с ID {subject_id} не входит в учебный план этой группы.")
+                                current_subjects_names = []
+                                for subj_id in group.curriculum_subject_ids:
+                                    subj = self.subject_repo.get_by_id(subj_id)
+                                    if subj:
+                                        current_subjects_names.append(f"{subj.id}: {subj.name}")
+                                subjects_list = ", ".join(current_subjects_names) if current_subjects_names else "нет"
+                                ConsoleIO.show_status(f"Текущие предметы в учебном плане: {subjects_list}", "info")
+                        else:
+                            ConsoleIO.show_error("Неверный ID предмета. Пожалуйста, введите число.")
+                    else:
+                        ConsoleIO.show_warning("Нет предметов для удаления.")
+                    input("Нажмите Enter...")
+                
+                elif choice == "0":
+                    break
 
     def _manage_notice_board(self):
         """Управление доской объявлений"""

@@ -335,8 +335,8 @@ class TeacherController:
             return
 
         ConsoleIO.show_header("Выбор группы")
-        headers = ["ID: Название", "Название"]
-        data = [[f"{g.id}: {g.name}", g.name] for g in teacher_groups]
+        headers = ["ID", "Название"]
+        data = [[g.id, g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
         group_id_input = ConsoleIO.get_input("Введите ID группы")
@@ -410,8 +410,8 @@ class TeacherController:
             return
 
         ConsoleIO.show_header("Выбор группы")
-        headers = ["ID: Название", "Название"]
-        data = [[f"{g.id}: {g.name}", g.name] for g in teacher_groups]
+        headers = ["ID", "Название"]
+        data = [[g.id, g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
         group_id_input = ConsoleIO.get_input("Введите ID группы")
@@ -435,8 +435,8 @@ class TeacherController:
             return
 
         ConsoleIO.show_header(f"Выбор предмета для группы: {group.name}")
-        headers = ["ID: Название", "Название"]
-        data = [[f"{s.id}: {s.name}", s.name] for s in subjects]
+        headers = ["ID", "Название"]
+        data = [[s.id, s.name] for s in subjects]
         ConsoleIO.draw_table(headers, data)
         
         subject_id = ConsoleIO.get_input("Введите ID предмета")
@@ -502,8 +502,8 @@ class TeacherController:
             return
 
         ConsoleIO.show_header("Массовая отметка посещаемости - Все присутствуют")
-        headers = ["ID: Название", "Название"]
-        data = [[f"{g.id}: {g.name}", g.name] for g in teacher_groups]
+        headers = ["ID", "Название"]
+        data = [[g.id, g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
         group_id_input = ConsoleIO.get_input("Введите ID группы")
