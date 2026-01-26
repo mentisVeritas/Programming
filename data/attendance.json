@@ -4138,5 +4138,4325 @@
         "date": "2024-11-27",
         "status": "Absent",
         "teacher_id": 6
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "11",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "12",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-16",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-19",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-22",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-25",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-28",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-10-31",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-03",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-06",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-09",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-12",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-15",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-18",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "13",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "14",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "15",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "16",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "17",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "18",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "19",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "20",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "21",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "22",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-12",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-15",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-18",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "23",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "24",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "25",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "26",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-03",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-06",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-09",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-12",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-15",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-18",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "27",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "28",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-12",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-15",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-18",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "29",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "30",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "31",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-12",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-15",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-18",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "32",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-12",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-15",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-18",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-21",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-24",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "33",
+        "date": "2024-11-27",
+        "status": "Absent",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-09-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-01",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-04",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-07",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-10",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-13",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-16",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-19",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-22",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-25",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-28",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-10-31",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-03",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-06",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-09",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-12",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-15",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-18",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-21",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-24",
+        "status": "Present",
+        "teacher_id": 8
+    },
+    {
+        "student_id": "34",
+        "date": "2024-11-27",
+        "status": "Present",
+        "teacher_id": 8
     }
 ]

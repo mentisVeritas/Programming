@@ -24,7 +24,9 @@ class AttendanceRepository:
         self._save(records)
 
     def get_by_student(self, student_id):
-        return [r for r in self.get_all() if r.student_id == student_id]
+        # Приводим к строке для сравнения (в JSON хранится как строка)
+        student_id_str = str(student_id)
+        return [r for r in self.get_all() if str(r.student_id) == student_id_str]
 
     def _save(self, records):
         data = [r.to_dict() for r in records]

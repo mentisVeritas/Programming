@@ -18,8 +18,10 @@ class GradeRepository:
         self._save(records)
 
     def get_by_student(self, student_id):
+        # Приводим к строке для сравнения (в JSON хранится как строка)
+        student_id_str = str(student_id)
         all_grades = self.get_all()
-        return [g for g in all_grades if g.student_id == student_id]
+        return [g for g in all_grades if str(g.student_id) == student_id_str]
 
     def _save(self, records):
         data = [r.to_dict() for r in records]

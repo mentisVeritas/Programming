@@ -147,10 +147,39 @@ class TeacherController:
             input("Нажмите Enter...")
             return
 
-        students = [u for u in self.user_repo.get_all() if u.role == "Student"]
+        if not self.current_user:
+            ConsoleIO.show_warning("Пользователь не определен.")
+            input("Нажмите Enter...")
+            return
+
+        # Получаем предметы учителя
+        teacher_subjects = []
+        if hasattr(self.current_user, 'assigned_subjects') and self.current_user.assigned_subjects:
+            if self.subject_repo:
+                for subj_id in self.current_user.assigned_subjects:
+                    subject = self.subject_repo.get_by_id(subj_id)
+                    if subject:
+                        teacher_subjects.append(subject.name)
+        
+        if not teacher_subjects:
+            ConsoleIO.show_warning("У вас нет назначенных предметов.")
+            input("Нажмите Enter...")
+            return
+
+        # Получаем группы учителя
+        teacher_groups = []
+        if hasattr(self.current_user, 'assigned_groups') and self.current_user.assigned_groups:
+            teacher_groups = self.current_user.assigned_groups
+
+        # Фильтруем студентов: только из групп учителя
+        all_students = [u for u in self.user_repo.get_all() if u.role == "Student"]
+        if teacher_groups:
+            students = [s for s in all_students if s.group_id in teacher_groups]
+        else:
+            students = all_students
         
         if not students:
-            ConsoleIO.show_warning("Студенты не найдены.")
+            ConsoleIO.show_warning("Студенты не найдены в ваших группах.")
             input("Нажмите Enter...")
             return
 
@@ -162,9 +191,29 @@ class TeacherController:
             "CRITICAL RISK": "КРИТИЧЕСКИЙ РИСК",
             "GOOD / STABLE": "ХОРОШО / СТАБИЛЬНО"
         }
+        
+        teacher_id = self.current_user.id
+        
         for student in students:
-            avg_grade = self.grade_service.get_student_average(student.id)
-            attn_pct = self.attn_service.get_attendance_percentage(student.id)
+            # Фильтруем оценки только по предметам учителя
+            all_grades = self.grade_repo.get_by_student(student.id)
+            filtered_grades = [g for g in all_grades if g.subject in teacher_subjects]
+            
+            if filtered_grades:
+                avg_grade = sum(float(g.grade) for g in filtered_grades) / len(filtered_grades)
+            else:
+                avg_grade = 0.0
+            
+            # Фильтруем посещаемость только по записям этого учителя
+            all_attendance = self.attn_repo.get_by_student(student.id)
+            filtered_attendance = [a for a in all_attendance if a.teacher_id == teacher_id]
+            
+            if filtered_attendance:
+                present = sum(1 for r in filtered_attendance if r.status == "Present")
+                attn_pct = (present / len(filtered_attendance)) * 100
+            else:
+                attn_pct = 0.0
+            
             status = self.analytics.get_academic_status(avg_grade, attn_pct)
             status_ru = status_translations.get(status, status)
             
@@ -290,7 +339,13 @@ class TeacherController:
         data = [[f"{g.id}: {g.name}", g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
-        group_id = ConsoleIO.get_input("Введите ID группы")
+        group_id_input = ConsoleIO.get_input("Введите ID группы")
+        if not group_id_input.isdigit():
+            ConsoleIO.show_error("Неверный ID группы.")
+            input("Нажмите Enter...")
+            return
+        
+        group_id = int(group_id_input)
         group = self.group_repo.get_by_id(group_id)
         if not group or group_id not in self.current_user.assigned_groups:
             ConsoleIO.show_error("Неверная группа или вы не прикреплены к этой группе.")
@@ -309,7 +364,13 @@ class TeacherController:
         data = [[s.id, s.full_name] for s in students]
         ConsoleIO.draw_table(headers, data)
         
-        student_id = ConsoleIO.get_input("Введите ID студента")
+        student_id_input = ConsoleIO.get_input("Введите ID студента")
+        if not student_id_input.isdigit():
+            ConsoleIO.show_error("Неверный ID студента.")
+            input("Нажмите Enter...")
+            return
+        
+        student_id = int(student_id_input)
         student = self.user_repo.get_by_id(student_id)
         if not student or student_id not in [s.id for s in students]:
             ConsoleIO.show_error("Неверный студент.")
@@ -353,7 +414,13 @@ class TeacherController:
         data = [[f"{g.id}: {g.name}", g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
-        group_id = ConsoleIO.get_input("Введите ID группы")
+        group_id_input = ConsoleIO.get_input("Введите ID группы")
+        if not group_id_input.isdigit():
+            ConsoleIO.show_error("Неверный ID группы.")
+            input("Нажмите Enter...")
+            return
+        
+        group_id = int(group_id_input)
         group = self.group_repo.get_by_id(group_id)
         if not group or group_id not in self.current_user.assigned_groups:
             ConsoleIO.show_error("Неверная группа или вы не прикреплены к этой группе.")
@@ -439,7 +506,13 @@ class TeacherController:
         data = [[f"{g.id}: {g.name}", g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
-        group_id = ConsoleIO.get_input("Введите ID группы")
+        group_id_input = ConsoleIO.get_input("Введите ID группы")
+        if not group_id_input.isdigit():
+            ConsoleIO.show_error("Неверный ID группы.")
+            input("Нажмите Enter...")
+            return
+        
+        group_id = int(group_id_input)
         group = self.group_repo.get_by_id(group_id)
         if not group or group_id not in self.current_user.assigned_groups:
             ConsoleIO.show_error("Неверная группа.")
