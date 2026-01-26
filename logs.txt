@@ -276,3 +276,10 @@
 [2026-01-26 07:32:25] User: sanjar_practice | Action: Tizimga kirish
 [2026-01-26 07:32:27] User: sanjar_practice | Action: Guruh davomatini ommaviy belgilash
 [2026-01-26 07:37:57] User: sanjarbe_bah | Action: Tizimga kirish
+[2026-01-26 09:19:41] User: admin | Action: Tizimga kirish
+[2026-01-26 09:20:08] User: admin | Action: Foydalanuvchilarni boshqarish menyusi ochildi
+[2026-01-26 09:22:18] User: admin | Action: Tizimga kirish
+[2026-01-26 09:22:30] User: admin | Action: Foydalanuvchilarni boshqarish menyusi ochildi
+[2026-01-26 09:25:37] User: admin | Action: Foydalanuvchini tahrirlash
+[2026-01-26 09:26:01] User: admin | Action: Foydalanuvchi parolini qayta tiklash
+[2026-01-26 09:26:45] User: asta | Action: Tizimga kirish
