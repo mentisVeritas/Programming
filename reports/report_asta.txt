@@ -1,7 +1,7 @@
-ОТЧЕТ О ПРОГРЕССЕ СТУДЕНТА
+TALABA PROGRESSI HAQIDA HISOBOT
 ==============================
-Студент: Aster Clover
-Средний балл: 0.00
-Посещаемость: 100.0%
+Talaba: Aster Clover
+O'rtacha baho: 0.00
+Davomat: 100.0%
 ------------------------------
-Детальные оценки:
+Batafsil baholar:

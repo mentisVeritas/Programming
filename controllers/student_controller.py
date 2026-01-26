@@ -18,14 +18,14 @@ class StudentController:
         self.current_user = user
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header(f"║ ПОРТАЛ СТУДЕНТА - {user.full_name} ║")
-            print("1. Мои оценки")
-            print("2. Моя посещаемость")
-            print("3. Сводка прогресса")
-            print("4. Скачать отчет о прогрессе (TXT)")
-            print("0. Вернуться в главное меню")
+            ConsoleIO.show_header(f"║ TALABA PORTALI - {user.full_name} ║")
+            print("1. Mening baholarim")
+            print("2. Mening davomatim")
+            print("3. Progress xulosasi")
+            print("4. Progress hisobotini yuklab olish (TXT)")
+            print("0. Asosiy menyuga qaytish")
 
-            choice = ConsoleIO.get_input("Выберите опцию")
+            choice = ConsoleIO.get_input("Variantni tanlang")
 
             if choice == "1":
                 self._show_grades()
@@ -39,80 +39,82 @@ class StudentController:
                 break
 
     def _show_grades(self):
-        ConsoleIO.show_header("Мои оценки")
+        ConsoleIO.show_header("Mening baholarim")
         
-        # Получаем оценки текущего студента
+        # Joriy talabaning baholarini olamiz
         grades = self.grade_repo.get_by_student(self.current_user.id)
         avg = self.grade_service.get_student_average(self.current_user.id)
 
         if not grades:
-            ConsoleIO.show_warning("Оценки еще не записаны.")
+            ConsoleIO.show_warning("Baholar hali yozilmagan.")
         else:
-            headers = ["Предмет", "Оценка", "Дата"]
+            headers = ["Fan", "Baho", "Sana"]
             data = [[g.subject, g.grade, g.date] for g in grades]
             ConsoleIO.draw_table(headers, data)
 
-        print(f"\n{'ОБЩИЙ СРЕДНИЙ БАЛЛ':<20}: {avg:.2f}")
-        input("\nНажмите Enter для возврата...")
+        ortacha_baho = "UMUMIY O'RTACHA BAHO"
+        print(f"\n{ortacha_baho:<20}: {avg:.2f}")
+        input("\nQaytish uchun Enter tugmasini bosing...")
 
     def _show_attendance(self):
-        ConsoleIO.show_header("Моя посещаемость")
+        ConsoleIO.show_header("Mening davomatim")
         
         records = self.attn_repo.get_by_student(self.current_user.id)
         pct = self.attn_service.get_attendance_percentage(self.current_user.id)
         
         if records:
-            headers = ["Дата", "Статус"]
-            status_translations = {"Present": "Присутствует", "Absent": "Отсутствует"}
+            headers = ["Sana", "Status"]
+            status_translations = {"Present": "Qatnashdi", "Absent": "Qatnashmadi"}
             data = [[r.date, status_translations.get(r.status, r.status)] for r in records]
             ConsoleIO.draw_table(headers, data)
         else:
-            ConsoleIO.show_warning("Записи о посещаемости не найдены.")
+            ConsoleIO.show_warning("Davomat yozuvlari topilmadi.")
         
-        print(f"\n{'Процент посещаемости':<20}: {pct:.1f}%")
+        print(f"\n{'Davomat foizi':<20}: {pct:.1f}%")
         if pct < 80:
-            ConsoleIO.show_warning("Ваша посещаемость ниже 80%!")
+            ConsoleIO.show_warning("Sizning davomatingiz 80% dan past!")
         
-        input("\nНажмите Enter для возврата...")
+        input("\nQaytish uchun Enter tugmasini bosing...")
 
     def _progress_summary(self):
-        ConsoleIO.show_header("Сводка прогресса")
+        ConsoleIO.show_header("Progress xulosasi")
         
         grades = self.grade_repo.get_by_student(self.current_user.id)
         avg_grade = self.grade_service.get_student_average(self.current_user.id)
         attn_pct = self.attn_service.get_attendance_percentage(self.current_user.id)
         status = self.analytics.get_academic_status(avg_grade, attn_pct)
         
-        # Progress bar для среднего балла
+        # O'rtacha baho uchun progress bar
         grade_bar = self.analytics.generate_progress_bar(avg_grade, length=20)
         attn_bar = self.analytics.generate_progress_bar(attn_pct, length=20)
         
         status_translations = {
-            "EXCELLENT": "ОТЛИЧНО",
-            "AT RISK": "В ЗОНЕ РИСКА",
-            "CRITICAL RISK": "КРИТИЧЕСКИЙ РИСК",
-            "GOOD / STABLE": "ХОРОШО / СТАБИЛЬНО"
+            "EXCELLENT": "A'LO",
+            "AT RISK": "XAVF ZONASIDA",
+            "CRITICAL RISK": "KRITIK XAVF",
+            "GOOD / STABLE": "YAXSHI / BARQAROR"
         }
-        status_ru = status_translations.get(status, status)
+        status_uz = status_translations.get(status, status)
         
-        print(f"\n{'Метрика':<25} | {'Значение':<30}")
+        print(f"\n{'Metrika':<25} | {'Qiymat':<30}")
         print("-" * 60)
-        print(f"{'Средний балл':<25} | {grade_bar:<30}")
-        print(f"{'Процент посещаемости':<25} | {attn_bar:<30}")
-        print(f"{'Академический статус':<25} | {status_ru:<30}")
+        ortacha_baho = "O'rtacha baho"
+        print(f"{ortacha_baho:<25} | {grade_bar:<30}")
+        print(f"{'Davomat foizi':<25} | {attn_bar:<30}")
+        print(f"{'Akademik status':<25} | {status_uz:<30}")
         
-        # Визуальный индикатор статуса
+        # Status ko'rsatkichi
         if status == "EXCELLENT":
-            ConsoleIO.show_status("Отличная успеваемость! Продолжайте в том же духе!", "ok")
+            ConsoleIO.show_status("A'lo o'qish! Shu tarzda davom eting!", "ok")
         elif "RISK" in status:
-            ConsoleIO.show_warning(f"Статус: {status_ru} - Пожалуйста, улучшите свою успеваемость.")
+            ConsoleIO.show_warning(f"Status: {status_uz} - Iltimos, o'qishingizni yaxshilang.")
         else:
-            ConsoleIO.show_status(f"Статус: {status_ru} - Хороший прогресс.", "info")
+            ConsoleIO.show_status(f"Status: {status_uz} - Yaxshi progress.", "info")
         
-        input("\nНажмите Enter для возврата...")
+        input("\nQaytish uchun Enter tugmasini bosing...")
 
     def _download_report(self):
-        ConsoleIO.show_header("Скачать отчет о прогрессе")
+        ConsoleIO.show_header("Progress hisobotini yuklab olish")
         
         grades = self.grade_repo.get_by_student(self.current_user.id)
         avg = self.grade_service.get_student_average(self.current_user.id)
@@ -121,5 +123,5 @@ class StudentController:
         path = self.report_service.generate_student_txt_report(
             self.current_user, grades, avg, attn
         )
-        ConsoleIO.show_message(f"Отчет успешно создан: {path}")
-        input("Нажмите Enter...")
+        ConsoleIO.show_message(f"Hisobot muvaffaqiyatli yaratildi: {path}")
+        input("Enter tugmasini bosing...")

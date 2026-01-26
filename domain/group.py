@@ -1,9 +1,9 @@
 class Group:
     def __init__(self, id=None, group_id=None, name=None, curriculum_subject_ids=None):
-        # Поддержка обоих форматов: id (из JSON) или group_id (при создании)
+        # Ikkala formatni qo'llab-quvvatlash: id (JSON dan) yoki group_id (yaratishda)
         self.id = id or group_id
         self.name = name
-        self.curriculum_subject_ids = curriculum_subject_ids or []  # Список ID предметов в учебном плане
+        self.curriculum_subject_ids = curriculum_subject_ids or []  # O'quv rejasidagi fanlar ID ro'yxati
 
     def to_dict(self):
         return {

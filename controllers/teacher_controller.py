@@ -27,18 +27,18 @@ class TeacherController:
         self.current_user = user
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header(f"║ РАБОЧАЯ ОБЛАСТЬ УЧИТЕЛЯ - {user.full_name} ║")
-            print("1. Отметить посещаемость (Пошагово)")
-            print("2. Добавить оценку (Пошагово)")
-            print("3. Массовая отметка посещаемости")
-            print("4. Аналитика группы")
-            print("5. Анализ трендов")
-            print("6. Топ/Отстающие студенты")
-            print("7. Поиск студентов")
-            print("8. Экспорт отчетов")
-            print("0. Вернуться в главное меню")
+            ConsoleIO.show_header(f"║ O'QITUVCHI ISH MAYDONI - {user.full_name} ║")
+            print("1. Davomatni belgilash (Qadam-baqadam)")
+            print("2. Baho qo'shish (Qadam-baqadam)")
+            print("3. Ommaviy davomat belgilash")
+            print("4. Guruh analitikasi")
+            print("5. Trend tahlili")
+            print("6. Eng yaxshi/Orqada qolgan talabalar")
+            print("7. Talabalarni qidirish")
+            print("8. Hisobotlarni eksport qilish")
+            print("0. Asosiy menyuga qaytish")
 
-            choice = ConsoleIO.get_input("Выберите опцию")
+            choice = ConsoleIO.get_input("Variantni tanlang")
 
             if choice == "1":
                 self._mark_attendance_drilldown()
@@ -61,98 +61,98 @@ class TeacherController:
 
     def _get_student_selection(self):
         students = [u for u in self.user_repo.get_all() if u.role == "Student"]
-        print("\n--- Список студентов ---")
+        print("\n--- Talabalar ro'yxati ---")
         for s in students:
             group_info = ""
             if s.group_id and self.group_repo:
                 group = self.group_repo.get_by_id(s.group_id)
                 if group:
-                    group_info = f" | Группа: {group.name}"
-            print(f"ID: {s.id} | Имя: {s.full_name}{group_info}")
+                    group_info = f" | Guruh: {group.name}"
+            print(f"ID: {s.id} | Ism: {s.full_name}{group_info}")
 
         while True:
-            sid = ConsoleIO.get_input("Введите ID студента (или '0' для отмены)")
+            sid = ConsoleIO.get_input("Talaba ID kiriting (yoki bekor qilish uchun '0')")
             if sid == "0":
                 return None
 
-            # Проверяем, существует ли такой студент
+            # Talaba mavjudligini tekshiramiz
             student = self.user_repo.get_by_id(sid)
             if student and student.role == "Student":
                 return sid
             else:
-                ConsoleIO.show_error(f"Студент с ID {sid} не найден. Попробуйте снова.")
+                ConsoleIO.show_error(f"ID {sid} bo'lgan talaba topilmadi. Qayta urinib ko'ring.")
 
-    @log_action(action_description="Отметка посещаемости студента")
+    @log_action(action_description="Talaba davomatini belgilash")
     def _mark_attendance(self):
         student_id = self._get_student_selection()
         if not student_id:
             return
 
-        # Валидация существования студента
+        # Talaba mavjudligini tekshirish
         if not Validator.student_exists(student_id, self.user_repo):
-            ConsoleIO.show_error(f"Студент с ID {student_id} не существует.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error(f"ID {student_id} bo'lgan talaba mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Валидация даты
+        # Sana validatsiyasi
         while True:
-            date = ConsoleIO.get_input("Дата (ГГГГ-ММ-ДД)")
+            date = ConsoleIO.get_input("Sana (YYYY-MM-DD)")
             if Validator.is_valid_date(date):
                 break
-            ConsoleIO.show_error("Неверная дата! Используйте формат ГГГГ-ММ-ДД (например, 2024-05-20) и убедитесь, что дата существует.")
+            ConsoleIO.show_error("Noto'g'ri sana! YYYY-MM-DD formatini ishlating (masalan, 2024-05-20) va sana mavjudligiga ishonch hosil qiling.")
 
-        # Валидация статуса
+        # Status validatsiyasi
         while True:
-            status = ConsoleIO.get_input("Статус (1 - Присутствует, 0 - Отсутствует)")
+            status = ConsoleIO.get_input("Status (1 - Qatnashdi, 0 - Qatnashmadi)")
             if status in ["1", "0"]:
                 break
-            ConsoleIO.show_error("Пожалуйста, введите только 1 или 0.")
+            ConsoleIO.show_error("Iltimos, faqat 1 yoki 0 kiriting.")
 
         status_str = "Present" if status == "1" else "Absent"
 
         self.mark_attn_uc.execute(student_id, date, status_str, self.current_user)
-        ConsoleIO.show_message("Посещаемость отмечена!")
-        input("Нажмите Enter...")
+        ConsoleIO.show_message("Davomat belgilandi!")
+        input("Enter tugmasini bosing...")
 
-    @log_action(action_description="Добавление оценки студенту")
+    @log_action(action_description="Talabaga baho qo'shish")
     def _add_grade(self):
         student_id = self._get_student_selection()
         if not student_id:
             return
 
-        # Валидация существования студента
+        # Talaba mavjudligini tekshirish
         if not Validator.student_exists(student_id, self.user_repo):
-            ConsoleIO.show_error(f"Студент с ID {student_id} не существует.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error(f"ID {student_id} bo'lgan talaba mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
-        subject = ConsoleIO.get_input("Предмет")
+        subject = ConsoleIO.get_input("Fan")
 
-        # Валидация оценки
+        # Baho validatsiyasi
         while True:
-            grade = ConsoleIO.get_input("Оценка (0-100)")
+            grade = ConsoleIO.get_input("Baho (0-100)")
             if Validator.is_valid_score(grade):
                 break
-            ConsoleIO.show_error("Неверная оценка! Должно быть число от 0 до 100.")
+            ConsoleIO.show_error("Noto'g'ri baho! 0 dan 100 gacha bo'lgan raqam bo'lishi kerak.")
 
         self.add_grade_uc.execute(student_id, subject, grade, self.current_user)
-        ConsoleIO.show_message("Оценка добавлена!")
-        input("Нажмите Enter...")
+        ConsoleIO.show_message("Baho qo'shildi!")
+        input("Enter tugmasini bosing...")
 
     def _group_analytics(self):
-        ConsoleIO.show_header("Панель аналитики группы")
+        ConsoleIO.show_header("Guruh analitikasi paneli")
         
         if not self.grade_repo or not self.attn_repo:
-            ConsoleIO.show_warning("Репозитории недоступны для аналитики.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Analitika uchun repozitoriyalar mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
         if not self.current_user:
-            ConsoleIO.show_warning("Пользователь не определен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Foydalanuvchi aniqlanmagan.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Получаем предметы учителя
+        # O'qituvchi fanlarini olamiz
         teacher_subjects = []
         if hasattr(self.current_user, 'assigned_subjects') and self.current_user.assigned_subjects:
             if self.subject_repo:
@@ -162,16 +162,16 @@ class TeacherController:
                         teacher_subjects.append(subject.name)
         
         if not teacher_subjects:
-            ConsoleIO.show_warning("У вас нет назначенных предметов.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Sizga tayinlangan fanlar yo'q.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Получаем группы учителя
+        # O'qituvchi guruhlarini olamiz
         teacher_groups = []
         if hasattr(self.current_user, 'assigned_groups') and self.current_user.assigned_groups:
             teacher_groups = self.current_user.assigned_groups
 
-        # Фильтруем студентов: только из групп учителя
+        # Talabalarni filtrlash: faqat o'qituvchi guruhlaridan
         all_students = [u for u in self.user_repo.get_all() if u.role == "Student"]
         if teacher_groups:
             students = [s for s in all_students if s.group_id in teacher_groups]
@@ -179,23 +179,23 @@ class TeacherController:
             students = all_students
         
         if not students:
-            ConsoleIO.show_warning("Студенты не найдены в ваших группах.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Sizning guruhlaringizda talabalar topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Собираем данные для каждого студента
+        # Har bir talaba uchun ma'lumotlarni yig'amiz
         table_data = []
         status_translations = {
-            "EXCELLENT": "ОТЛИЧНО",
-            "AT RISK": "В ЗОНЕ РИСКА",
-            "CRITICAL RISK": "КРИТИЧЕСКИЙ РИСК",
-            "GOOD / STABLE": "ХОРОШО / СТАБИЛЬНО"
+            "EXCELLENT": "A'LO",
+            "AT RISK": "XAVF ZONASIDA",
+            "CRITICAL RISK": "KRITIK XAVF",
+            "GOOD / STABLE": "YAXSHI / BARQAROR"
         }
         
         teacher_id = self.current_user.id
         
         for student in students:
-            # Фильтруем оценки только по предметам учителя
+            # Baholarni faqat o'qituvchi fanlari bo'yicha filtrlash
             all_grades = self.grade_repo.get_by_student(student.id)
             filtered_grades = [g for g in all_grades if g.subject in teacher_subjects]
             
@@ -204,7 +204,7 @@ class TeacherController:
             else:
                 avg_grade = 0.0
             
-            # Фильтруем посещаемость только по записям этого учителя
+            # Davomatni faqat shu o'qituvchi yozuvlari bo'yicha filtrlash
             all_attendance = self.attn_repo.get_by_student(student.id)
             filtered_attendance = [a for a in all_attendance if a.teacher_id == teacher_id]
             
@@ -215,9 +215,9 @@ class TeacherController:
                 attn_pct = 0.0
             
             status = self.analytics.get_academic_status(avg_grade, attn_pct)
-            status_ru = status_translations.get(status, status)
+            status_uz = status_translations.get(status, status)
             
-            # Определяем индикатор риска
+            # Xavf ko'rsatkichini aniqlaymiz
             risk_indicator = "✅" if status == "EXCELLENT" else ("⚠️" if "RISK" in status else "•")
             
             table_data.append([
@@ -225,31 +225,31 @@ class TeacherController:
                 student.full_name,
                 f"{avg_grade:.2f}",
                 f"{attn_pct:.1f}%",
-                status_ru,
+                status_uz,
                 risk_indicator
             ])
 
-        headers = ["ID", "Имя студента", "Средний балл", "Посещаемость %", "Статус", "Риск"]
+        headers = ["ID", "Talaba ismi", "O'rtacha baho", "Davomat %", "Status", "Xavf"]
         ConsoleIO.draw_table(headers, table_data)
-        input("\nНажмите Enter для возврата...")
+        input("\nQaytish uchun Enter tugmasini bosing...")
 
     def _export_reports(self):
-        ConsoleIO.show_header("Экспорт отчетов")
+        ConsoleIO.show_header("Hisobotlarni eksport qilish")
         
         if not self.report_service or not self.grade_repo or not self.attn_repo:
-            ConsoleIO.show_warning("Сервис отчетов или репозитории недоступны.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Hisobotlar xizmati yoki repozitoriyalar mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
-        print("Выберите формат экспорта:")
-        print("1. CSV (Сводка по группе)")
-        print("2. TXT (Индивидуальные отчеты)")
-        choice = ConsoleIO.get_input("Формат (1-2)")
+        print("Eksport formatini tanlang:")
+        print("1. CSV (Guruh bo'yicha xulosa)")
+        print("2. TXT (Individual hisobotlar)")
+        choice = ConsoleIO.get_input("Format (1-2)")
 
         students = [u for u in self.user_repo.get_all() if u.role == "Student"]
         
         if choice == "1":
-            # CSV экспорт группового отчета
+            # CSV guruh hisobotini eksport qilish
             import csv
             import os
             os.makedirs("reports", exist_ok=True)
@@ -257,24 +257,24 @@ class TeacherController:
             
             with open(filename, "w", newline="", encoding="utf-8") as f:
                 writer = csv.writer(f)
-                writer.writerow(["ID студента", "Имя", "Средний балл", "Посещаемость %", "Статус"])
+                writer.writerow(["Talaba ID", "Ism", "O'rtacha baho", "Davomat %", "Status"])
                 for student in students:
                     avg = self.grade_service.get_student_average(student.id)
                     attn = self.attn_service.get_attendance_percentage(student.id)
                     status = self.analytics.get_academic_status(avg, attn)
                     status_translations = {
-                        "EXCELLENT": "ОТЛИЧНО",
-                        "AT RISK": "В ЗОНЕ РИСКА",
-                        "CRITICAL RISK": "КРИТИЧЕСКИЙ РИСК",
-                        "GOOD / STABLE": "ХОРОШО / СТАБИЛЬНО"
+                        "EXCELLENT": "A'LO",
+                        "AT RISK": "XAVF ZONASIDA",
+                        "CRITICAL RISK": "KRITIK XAVF",
+                        "GOOD / STABLE": "YAXSHI / BARQAROR"
                     }
-                    status_ru = status_translations.get(status, status)
-                    writer.writerow([student.id, student.full_name, f"{avg:.2f}", f"{attn:.1f}%", status_ru])
+                    status_uz = status_translations.get(status, status)
+                    writer.writerow([student.id, student.full_name, f"{avg:.2f}", f"{attn:.1f}%", status_uz])
             
-            ConsoleIO.show_message(f"Сводка по группе экспортирована в: {filename}")
+            ConsoleIO.show_message(f"Guruh bo'yicha xulosa eksport qilindi: {filename}")
         
         elif choice == "2":
-            # TXT экспорт для каждого студента
+            # Har bir talaba uchun TXT eksport
             exported = 0
             for student in students:
                 grades = self.grade_repo.get_by_student(student.id)
@@ -283,14 +283,14 @@ class TeacherController:
                 path = self.report_service.generate_student_txt_report(student, grades, avg, attn)
                 exported += 1
             
-            ConsoleIO.show_message(f"Экспортировано {exported} индивидуальных отчетов в директорию reports/.")
+            ConsoleIO.show_message(f"{exported} ta individual hisobot reports/ papkasiga eksport qilindi.")
         else:
-            ConsoleIO.show_error("Неверный выбор.")
+            ConsoleIO.show_error("Noto'g'ri tanlov.")
         
-        input("Нажмите Enter...")
+        input("Enter tugmasini bosing...")
 
     def _get_teacher_groups(self):
-        """Получить группы, к которым прикреплен учитель"""
+        """O'qituvchiga biriktirilgan guruhlarni olish"""
         if not self.group_repo:
             return []
         teacher_groups = []
@@ -301,17 +301,17 @@ class TeacherController:
         return teacher_groups
 
     def _get_group_students(self, group_id):
-        """Получить студентов из группы"""
+        """Guruhdan talabalarni olish"""
         all_students = [u for u in self.user_repo.get_all() if u.role == "Student"]
         return [s for s in all_students if s.group_id == group_id]
 
     def _get_group_subjects(self, group_id):
-        """Получить предметы из учебного плана группы, которые ведет учитель"""
+        """Guruhning o'quv rejasidagi fanlarni olish, ularni o'qituvchi o'qitadi"""
         group = self.group_repo.get_by_id(group_id) if self.group_repo else None
         if not group:
             return []
         
-        # Фильтруем предметы: только те, что в плане группы И ведет учитель
+        # Fanlarni filtrlash: faqat guruh rejasidagi VA o'qituvchi o'qitadigan
         teacher_subjects = []
         for subject_id in group.curriculum_subject_ids:
             if subject_id in self.current_user.assigned_subjects:
@@ -321,285 +321,285 @@ class TeacherController:
         return teacher_subjects
 
     def _mark_attendance_drilldown(self):
-        """Drill-down меню: Группа → Студент → Дата → Статус"""
+        """Qadam-baqadam menyu: Guruh → Talaba → Sana → Status"""
         if not self.group_repo:
-            ConsoleIO.show_error("Репозиторий групп недоступен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Guruhlar repozitoriyasi mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Шаг 1: Выбор группы
+        # Qadam 1: Guruhni tanlash
         teacher_groups = self._get_teacher_groups()
         if not teacher_groups:
-            ConsoleIO.show_warning("Вы не прикреплены ни к одной группе.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Siz hech qanday guruhga biriktirilmagansiz.")
+            input("Enter tugmasini bosing...")
             return
 
-        ConsoleIO.show_header("Выбор группы")
-        headers = ["ID", "Название"]
+        ConsoleIO.show_header("Guruhni tanlash")
+        headers = ["ID", "Nomi"]
         data = [[g.id, g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
-        group_id_input = ConsoleIO.get_input("Введите ID группы")
+        group_id_input = ConsoleIO.get_input("Guruh ID kiriting")
         if not group_id_input.isdigit():
-            ConsoleIO.show_error("Неверный ID группы.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri guruh ID.")
+            input("Enter tugmasini bosing...")
             return
         
         group_id = int(group_id_input)
         group = self.group_repo.get_by_id(group_id)
         if not group or group_id not in self.current_user.assigned_groups:
-            ConsoleIO.show_error("Неверная группа или вы не прикреплены к этой группе.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri guruh yoki siz bu guruhga biriktirilmagansiz.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Шаг 2: Выбор студента из группы
+        # Qadam 2: Guruhdan talabani tanlash
         students = self._get_group_students(group_id)
         if not students:
-            ConsoleIO.show_warning("В этой группе нет студентов.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Bu guruhda talabalar yo'q.")
+            input("Enter tugmasini bosing...")
             return
 
-        ConsoleIO.show_header(f"Выбор студента из группы: {group.name}")
-        headers = ["ID", "Имя"]
+        ConsoleIO.show_header(f"Guruhdan talabani tanlash: {group.name}")
+        headers = ["ID", "Ism"]
         data = [[s.id, s.full_name] for s in students]
         ConsoleIO.draw_table(headers, data)
         
-        student_id_input = ConsoleIO.get_input("Введите ID студента")
+        student_id_input = ConsoleIO.get_input("Talaba ID kiriting")
         if not student_id_input.isdigit():
-            ConsoleIO.show_error("Неверный ID студента.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri talaba ID.")
+            input("Enter tugmasini bosing...")
             return
         
         student_id = int(student_id_input)
         student = self.user_repo.get_by_id(student_id)
         if not student or student_id not in [s.id for s in students]:
-            ConsoleIO.show_error("Неверный студент.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri talaba.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Шаг 3: Дата и статус
+        # Qadam 3: Sana va status
         while True:
-            date = ConsoleIO.get_input("Дата (ГГГГ-ММ-ДД)")
+            date = ConsoleIO.get_input("Sana (YYYY-MM-DD)")
             if Validator.is_valid_date(date):
                 break
-            ConsoleIO.show_error("Неверная дата! Используйте формат ГГГГ-ММ-ДД")
+            ConsoleIO.show_error("Noto'g'ri sana! YYYY-MM-DD formatini ishlating")
 
         while True:
-            status = ConsoleIO.get_input("Статус (1 - Присутствует, 0 - Отсутствует)")
+            status = ConsoleIO.get_input("Status (1 - Qatnashdi, 0 - Qatnashmadi)")
             if status in ["1", "0"]:
                 break
-            ConsoleIO.show_error("Пожалуйста, введите только 1 или 0.")
+            ConsoleIO.show_error("Iltimos, faqat 1 yoki 0 kiriting.")
 
         status_str = "Present" if status == "1" else "Absent"
         self.mark_attn_uc.execute(student_id, date, status_str, self.current_user)
-        ConsoleIO.show_message("Посещаемость отмечена!")
-        input("Нажмите Enter...")
+        ConsoleIO.show_message("Davomat belgilandi!")
+        input("Enter tugmasini bosing...")
 
     def _add_grade_drilldown(self):
-        """Drill-down меню: Группа → Студент → Предмет → Оценка"""
+        """Qadam-baqadam menyu: Guruh → Talaba → Fan → Baho"""
         if not self.group_repo or not self.subject_repo:
-            ConsoleIO.show_error("Репозитории недоступны.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Repozitoriyalar mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Шаг 1: Выбор группы
+        # Qadam 1: Guruhni tanlash
         teacher_groups = self._get_teacher_groups()
         if not teacher_groups:
-            ConsoleIO.show_warning("Вы не прикреплены ни к одной группе.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Siz hech qanday guruhga biriktirilmagansiz.")
+            input("Enter tugmasini bosing...")
             return
 
-        ConsoleIO.show_header("Выбор группы")
-        headers = ["ID", "Название"]
+        ConsoleIO.show_header("Guruhni tanlash")
+        headers = ["ID", "Nomi"]
         data = [[g.id, g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
-        group_id_input = ConsoleIO.get_input("Введите ID группы")
+        group_id_input = ConsoleIO.get_input("Guruh ID kiriting")
         if not group_id_input.isdigit():
-            ConsoleIO.show_error("Неверный ID группы.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri guruh ID.")
+            input("Enter tugmasini bosing...")
             return
-        
+
         group_id = int(group_id_input)
         group = self.group_repo.get_by_id(group_id)
         if not group or group_id not in self.current_user.assigned_groups:
-            ConsoleIO.show_error("Неверная группа или вы не прикреплены к этой группе.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri guruh yoki siz bu guruhga biriktirilmagansiz.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Шаг 2: Выбор предмета (из учебного плана группы, который ведет учитель)
+        # Qadam 2: Fanni tanlash (guruhning o'quv rejasidan, o'qituvchi o'qitadigan)
         subjects = self._get_group_subjects(group_id)
         if not subjects:
-            ConsoleIO.show_warning("Для этой группы нет доступных предметов.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Bu guruh uchun mavjud fanlar yo'q.")
+            input("Enter tugmasini bosing...")
             return
 
-        ConsoleIO.show_header(f"Выбор предмета для группы: {group.name}")
-        headers = ["ID", "Название"]
+        ConsoleIO.show_header(f"Guruh uchun fanni tanlash: {group.name}")
+        headers = ["ID", "Nomi"]
         data = [[s.id, s.name] for s in subjects]
         ConsoleIO.draw_table(headers, data)
         
-        subject_id = ConsoleIO.get_input("Введите ID предмета")
+        subject_id = ConsoleIO.get_input("Fan ID kiriting")
         subject = self.subject_repo.get_by_id(subject_id)
         
-        # Валидация тройного пересечения
+        # Uch tomonlama kesishish validatsiyasi
         is_valid, message = Validator.validate_triple_intersection(
             self.current_user, group_id, int(subject_id) if subject_id.isdigit() else -1, self.group_repo
         )
         if not is_valid:
             message_translations = {
-                "Teacher is not assigned to this group": "Учитель не прикреплен к этой группе",
-                "Teacher does not teach this subject": "Учитель не ведет этот предмет",
-                "Subject is not in group's curriculum": "Предмет не входит в учебный план группы",
-                "Group not found": "Группа не найдена"
+                "Teacher is not assigned to this group": "O'qituvchi bu guruhga biriktirilmagan",
+                "Teacher does not teach this subject": "O'qituvchi bu fanni o'qitmaydi",
+                "Subject is not in group's curriculum": "Fan guruhning o'quv rejasiga kirmaydi",
+                "Group not found": "Guruh topilmadi"
             }
-            message_ru = message_translations.get(message, message)
-            ConsoleIO.show_error(f"Ошибка валидации: {message_ru}")
-            input("Нажмите Enter...")
+            message_uz = message_translations.get(message, message)
+            ConsoleIO.show_error(f"Validatsiya xatosi: {message_uz}")
+            input("Enter tugmasini bosing...")
             return
 
-        # Шаг 3: Выбор студента
+        # Qadam 3: Talabani tanlash
         students = self._get_group_students(group_id)
         if not students:
-            ConsoleIO.show_warning("В этой группе нет студентов.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Bu guruhda talabalar yo'q.")
+            input("Enter tugmasini bosing...")
             return
 
-        ConsoleIO.show_header(f"Выбор студента из группы: {group.name}")
-        headers = ["ID", "Имя"]
+        ConsoleIO.show_header(f"Guruhdan talabani tanlash: {group.name}")
+        headers = ["ID", "Ism"]
         data = [[s.id, s.full_name] for s in students]
         ConsoleIO.draw_table(headers, data)
         
-        student_id = ConsoleIO.get_input("Введите ID студента")
+        student_id = ConsoleIO.get_input("Talaba ID kiriting")
         if not Validator.student_exists(student_id, self.user_repo):
-            ConsoleIO.show_error("Неверный студент.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri talaba.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Шаг 4: Оценка
+        # Qadam 4: Baho
         while True:
-            grade = ConsoleIO.get_input("Оценка (0-100)")
+            grade = ConsoleIO.get_input("Baho (0-100)")
             if Validator.is_valid_score(grade):
                 break
-            ConsoleIO.show_error("Неверная оценка! Должно быть число от 0 до 100.")
+            ConsoleIO.show_error("Noto'g'ri baho! 0 dan 100 gacha bo'lgan raqam bo'lishi kerak.")
 
         self.add_grade_uc.execute(student_id, subject.name, grade, self.current_user)
-        ConsoleIO.show_message("Оценка добавлена!")
-        input("Нажмите Enter...")
+        ConsoleIO.show_message("Baho qo'shildi!")
+        input("Enter tugmasini bosing...")
 
-    @log_action(action_description="Массовая отметка посещаемости группы")
+    @log_action(action_description="Guruh davomatini ommaviy belgilash")
     def _bulk_mark_attendance(self):
-        """Bulk Action: Отметить всех студентов группы как Present"""
+        """Ommaviy harakat: Guruhning barcha talabalarini Qatnashdi sifatida belgilash"""
         if not self.group_repo:
-            ConsoleIO.show_error("Репозиторий групп недоступен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Guruhlar repozitoriyasi mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
         teacher_groups = self._get_teacher_groups()
         if not teacher_groups:
-            ConsoleIO.show_warning("Вы не прикреплены ни к одной группе.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Siz hech qanday guruhga biriktirilmagansiz.")
+            input("Enter tugmasini bosing...")
             return
 
-        ConsoleIO.show_header("Массовая отметка посещаемости - Все присутствуют")
-        headers = ["ID", "Название"]
+        ConsoleIO.show_header("Ommaviy davomat belgilash - Hammasi qatnashdi")
+        headers = ["ID", "Nomi"]
         data = [[g.id, g.name] for g in teacher_groups]
         ConsoleIO.draw_table(headers, data)
         
-        group_id_input = ConsoleIO.get_input("Введите ID группы")
+        group_id_input = ConsoleIO.get_input("Guruh ID kiriting")
         if not group_id_input.isdigit():
-            ConsoleIO.show_error("Неверный ID группы.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri guruh ID.")
+            input("Enter tugmasini bosing...")
             return
-        
+
         group_id = int(group_id_input)
         group = self.group_repo.get_by_id(group_id)
         if not group or group_id not in self.current_user.assigned_groups:
-            ConsoleIO.show_error("Неверная группа.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri guruh.")
+            input("Enter tugmasini bosing...")
             return
 
         students = self._get_group_students(group_id)
         if not students:
-            ConsoleIO.show_warning("В этой группе нет студентов.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Bu guruhda talabalar yo'q.")
+            input("Enter tugmasini bosing...")
             return
 
-        if not ConsoleIO.confirm_action(f"Отметить всех {len(students)} студентов как Присутствующие?"):
+        if not ConsoleIO.confirm_action(f"Barcha {len(students)} ta talabani Qatnashdi sifatida belgilash?"):
             return
 
-        # Валидация даты
+        # Sana validatsiyasi
         while True:
-            date = ConsoleIO.get_input("Дата (ГГГГ-ММ-ДД)")
+            date = ConsoleIO.get_input("Sana (YYYY-MM-DD)")
             if Validator.is_valid_date(date):
                 break
-            ConsoleIO.show_error("Неверная дата! Используйте формат ГГГГ-ММ-ДД")
+            ConsoleIO.show_error("Noto'g'ri sana! YYYY-MM-DD formatini ishlating")
 
-        # Отмечаем всех
+        # Hammasini belgilaymiz
         marked = 0
         for student in students:
             self.mark_attn_uc.execute(student.id, date, "Present", self.current_user)
             marked += 1
 
-        ConsoleIO.show_message(f"Отмечено {marked} студентов как Присутствующие.")
-        input("Нажмите Enter...")
+        ConsoleIO.show_message(f"{marked} ta talaba Qatnashdi sifatida belgilandi.")
+        input("Enter tugmasini bosing...")
 
     def _trend_analysis(self):
-        """Trend Analysis: Сравнение последних оценок со средними"""
-        ConsoleIO.show_header("Анализ трендов")
+        """Trend tahlili: Oxirgi baholarni o'rtachalar bilan solishtirish"""
+        ConsoleIO.show_header("Trend tahlili")
         
         if not self.grade_repo:
-            ConsoleIO.show_warning("Репозиторий оценок недоступен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Baholar repozitoriyasi mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
         students = [u for u in self.user_repo.get_all() if u.role == "Student"]
         if not students:
-            ConsoleIO.show_warning("Студенты не найдены.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Talabalar topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
         table_data = []
-        trend_translations = {"up": "Рост", "down": "Спад", "stable": "Стабильно"}
+        trend_translations = {"up": "O'sish", "down": "Pasayish", "stable": "Barqaror"}
         for student in students:
             grades = self.grade_repo.get_by_student(student.id)
             if len(grades) >= 3:
                 recent_avg, trend = self.analytics.analyze_trend(grades, num_recent=3)
                 if trend:
                     trend_icon = ConsoleIO.draw_trend(recent_avg - 10, recent_avg) if recent_avg else "↔️"
-                    trend_ru = trend_translations.get(trend, trend)
+                    trend_uz = trend_translations.get(trend, trend)
                     table_data.append([
                         student.id,
                         student.full_name,
-                        f"{recent_avg:.2f}" if recent_avg else "Н/Д",
+                        f"{recent_avg:.2f}" if recent_avg else "N/D",
                         trend_icon,
-                        trend_ru
+                        trend_uz
                     ])
 
         if table_data:
-            headers = ["ID", "Студент", "Среднее (последние)", "Тренд", "Направление"]
+            headers = ["ID", "Talaba", "O'rtacha (oxirgi)", "Trend", "Yo'nalish"]
             ConsoleIO.draw_table(headers, table_data)
         else:
-            ConsoleIO.show_warning("Недостаточно данных для анализа трендов (нужно минимум 3 оценки на студента).")
+            ConsoleIO.show_warning("Trend tahlili uchun ma'lumotlar yetarli emas (har bir talaba uchun kamida 3 ta baho kerak).")
         
-        input("\nНажмите Enter...")
+        input("\nEnter tugmasini bosing...")
 
     def _top_bottom_students(self):
-        """Показывает топ и отстающих студентов"""
-        ConsoleIO.show_header("Топ / Отстающие студенты")
+        """Eng yaxshi va orqada qolgan talabalarni ko'rsatadi"""
+        ConsoleIO.show_header("Eng yaxshi / Orqada qolgan talabalar")
         
         if not self.grade_repo:
-            ConsoleIO.show_warning("Репозиторий оценок недоступен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Baholar repozitoriyasi mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
         students = [u for u in self.user_repo.get_all() if u.role == "Student"]
         if not students:
-            ConsoleIO.show_warning("Студенты не найдены.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Talabalar topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Собираем данные
+        # Ma'lumotlarni yig'amiz
         students_data = []
         for student in students:
             avg = self.grade_service.get_student_average(student.id)
@@ -612,31 +612,31 @@ class TeacherController:
         top_students = self.analytics.get_top_students(students_data, top_n=5)
         bottom_students = self.analytics.get_bottom_students(students_data, bottom_n=5)
 
-        print("\n🏆 ТОП-5 СТУДЕНТОВ:")
-        headers = ["ID", "Имя", "Средний балл"]
+        print("\n🏆 TOP-5 TALABALAR:")
+        headers = ["ID", "Ism", "O'rtacha baho"]
         data = [[s['id'], s['name'], f"{s['avg_grade']:.2f}"] for s in top_students]
         ConsoleIO.draw_table(headers, data)
 
-        print("\n⚠️ ОТСТАЮЩИЕ 5 СТУДЕНТОВ:")
+        print("\n⚠️ ORQADA QOLGAN 5 TALABA:")
         data = [[s['id'], s['name'], f"{s['avg_grade']:.2f}"] for s in bottom_students]
         ConsoleIO.draw_table(headers, data)
         
-        input("\nНажмите Enter...")
+        input("\nEnter tugmasini bosing...")
 
     def _search_students(self):
-        """Поиск студентов по подстроке"""
-        ConsoleIO.show_header("Поиск студентов")
+        """Talabalarni qismiy qator bo'yicha qidirish"""
+        ConsoleIO.show_header("Talabalarni qidirish")
         
-        query = ConsoleIO.get_input("Введите запрос для поиска (имя или имя пользователя)")
+        query = ConsoleIO.get_input("Qidiruv so'rovini kiriting (ism yoki foydalanuvchi nomi)")
         if not query:
             return
 
         results = Validator.search_students(query, self.user_repo)
         if results:
-            headers = ["ID", "Имя", "Имя пользователя", "Группа"]
+            headers = ["ID", "Ism", "Foydalanuvchi nomi", "Guruh"]
             data = []
             for s in results:
-                group_name = "Н/Д"
+                group_name = "N/D"
                 if s.group_id and self.group_repo:
                     group = self.group_repo.get_by_id(s.group_id)
                     if group:
@@ -644,6 +644,6 @@ class TeacherController:
                 data.append([s.id, s.full_name, s.username, group_name])
             ConsoleIO.draw_table(headers, data)
         else:
-            ConsoleIO.show_warning("Студенты, соответствующие вашему запросу, не найдены.")
+            ConsoleIO.show_warning("So'rovingizga mos keladigan talabalar topilmadi.")
         
-        input("\nНажмите Enter...")
+        input("\nEnter tugmasini bosing...")

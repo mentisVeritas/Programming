@@ -1,0 +1,29 @@
+TALABA PROGRESSI HAQIDA HISOBOT
+==============================
+Talaba: Lutfullayev Nodirbek
+O'rtacha baho: 68.86
+Davomat: 100.0%
+------------------------------
+Batafsil baholar:
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 55 (2024-09-11)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 50 (2024-09-18)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 45 (2024-09-25)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 50 (2024-10-02)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 62 (2024-10-31)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 58 (2024-11-03)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 60 (2024-11-06)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 47 (2024-09-21)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 45 (2024-10-01)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 43 (2024-10-11)
+- Programming (AI Practice): 86 (2024-09-11)
+- Programming (AI Practice): 81 (2024-09-18)
+- Programming (AI Practice): 76 (2024-09-25)
+- Programming (AI Practice): 81 (2024-10-02)
+- Programming (AI Practice): 91 (2024-10-31)
+- Programming (AI Practice): 86 (2024-11-03)
+- Programming (AI Practice): 81 (2024-11-06)
+- Programming (AI Practice): 89 (2024-12-10)
+- Programming (AI Practice): 84 (2024-12-12)
+- Programming (AI Practice): 86 (2024-09-21)
+- Programming (AI Practice): 81 (2024-10-01)
+- Programming (AI Practice): 78 (2024-10-11)

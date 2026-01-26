@@ -7,8 +7,8 @@ class AuthenticationError(AppError):
     pass
 
 class AccessDeniedError(AppError):
-    """Ошибка доступа (нет прав)"""
-    def __init__(self, message="Доступ запрещен"):
+    """Kirish xatosi (huquq yo'q)"""
+    def __init__(self, message="Kirish taqiqlangan"):
         self.message = message
         super().__init__(self.message)
 

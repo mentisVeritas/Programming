@@ -3,12 +3,12 @@ class MenuRenderer:
     @staticmethod
     def show_main_menu(user):
         from ui.console_io import ConsoleIO
-        role_names = {"Admin": "Администратор", "Teacher": "Учитель", "Student": "Студент"}
+        role_names = {"Admin": "Administrator", "Teacher": "O'qituvchi", "Student": "Talaba"}
         role_name = role_names.get(user.role, user.role)
-        ConsoleIO.show_header(f"║ ГЛАВНОЕ МЕНЮ - {role_name.upper()} ║")
-        print(f"Вход выполнен как: {user.full_name}")
+        ConsoleIO.show_header(f"║ ASOSIY MENYU - {role_name.upper()} ║")
+        print(f"Kirish amalga oshirildi sifatida: {user.full_name}")
         print("-" * 50)
-        print(f"1. Войти в рабочую область {role_name.lower()}а")
-        print("0. Выйти")
-        print("E. Завершить программу")
+        print(f"1. {role_name} ish maydoniga kirish")
+        print("0. Chiqish")
+        print("E. Dasturni yakunlash")
         print("-" * 50)

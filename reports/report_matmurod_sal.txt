@@ -1,0 +1,21 @@
+TALABA PROGRESSI HAQIDA HISOBOT
+==============================
+Talaba: Salimov Matmurod
+O'rtacha baho: 89.43
+Davomat: 71.0%
+------------------------------
+Batafsil baholar:
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 92 (2024-12-10)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 88 (2024-12-12)
+- Programming (AI Practice): 92 (2024-09-11)
+- Programming (AI Practice): 87 (2024-09-18)
+- Programming (AI Practice): 82 (2024-09-25)
+- Programming (AI Practice): 87 (2024-10-02)
+- Programming (AI Practice): 97 (2024-10-31)
+- Programming (AI Practice): 92 (2024-11-03)
+- Programming (AI Practice): 87 (2024-11-06)
+- Programming (AI Practice): 95 (2024-12-10)
+- Programming (AI Practice): 90 (2024-12-12)
+- Programming (AI Practice): 92 (2024-09-21)
+- Programming (AI Practice): 87 (2024-10-01)
+- Programming (AI Practice): 84 (2024-10-11)

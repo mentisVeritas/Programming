@@ -1,0 +1,26 @@
+TALABA PROGRESSI HAQIDA HISOBOT
+==============================
+Talaba: Mardonkulov Samir
+O'rtacha baho: 69.16
+Davomat: 100.0%
+------------------------------
+Batafsil baholar:
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 55 (2024-09-11)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 50 (2024-09-18)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 45 (2024-09-25)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 50 (2024-10-02)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 36 (2024-09-21)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 34 (2024-10-01)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 32 (2024-10-11)
+- Programming (AI Practice): 87 (2024-09-11)
+- Programming (AI Practice): 82 (2024-09-18)
+- Programming (AI Practice): 77 (2024-09-25)
+- Programming (AI Practice): 82 (2024-10-02)
+- Programming (AI Practice): 92 (2024-10-31)
+- Programming (AI Practice): 87 (2024-11-03)
+- Programming (AI Practice): 82 (2024-11-06)
+- Programming (AI Practice): 90 (2024-12-10)
+- Programming (AI Practice): 85 (2024-12-12)
+- Programming (AI Practice): 87 (2024-09-21)
+- Programming (AI Practice): 82 (2024-10-01)
+- Programming (AI Practice): 79 (2024-10-11)

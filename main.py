@@ -76,24 +76,24 @@ class Application:
             else:
                 ConsoleIO.clear_screen()
                 MenuRenderer.show_main_menu(self.current_user)
-                choice = ConsoleIO.get_input("Выберите опцию").upper()
+                choice = ConsoleIO.get_input("Variantni tanlang").upper()
 
                 if choice == "0":
                     self.current_user = None
-                    ConsoleIO.show_status("Выход выполнен успешно.", "info")
-                    input("  Нажмите Enter...")
+                    ConsoleIO.show_status("Chiqish muvaffaqiyatli amalga oshirildi.", "info")
+                    input("  Enter tugmasini bosing...")
                 elif choice == "E":
-                    ConsoleIO.show_status("До свидания!", "info")
+                    ConsoleIO.show_status("Xayr!", "info")
                     sys.exit()
                 else:
                     self.handle_menu_choice(choice)
 
     def _show_notice_board(self):
-        """Отображает доску объявлений после входа"""
+        """E'lonlar doskasini ko'rsatadi"""
         announcements = self.announcement_repo.get_latest(limit=3)
         if announcements:
             ConsoleIO.show_notice_board(announcements)
-            input("  Нажмите Enter для продолжения...")
+            input("  Davom etish uchun Enter tugmasini bosing...")
 
     def handle_menu_choice(self, choice):
         if choice == "1":
@@ -104,8 +104,8 @@ class Application:
             elif self.current_user.role == "Student":
                 self.student_controller.run_student_menu(user=self.current_user)
         else:
-            ConsoleIO.show_error(f"Неверная опция '{choice}'.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error(f"Noto'g'ri variant '{choice}'.")
+            input("Enter tugmasini bosing...")
 
 
 if __name__ == "__main__":

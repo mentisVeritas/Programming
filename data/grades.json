@@ -3372,5 +3372,12 @@
         "grade": "61",
         "teacher_id": 8,
         "date": "2024-10-11"
+    },
+    {
+        "student_id": "19",
+        "subject": "Programming (AI Practice)",
+        "grade": "100",
+        "teacher_id": 8,
+        "date": "2026-01-26"
     }
 ]

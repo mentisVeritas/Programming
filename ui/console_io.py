@@ -2,7 +2,7 @@ import os
 import sys
 
 class ANSIColors:
-    """ANSI коды для цветного вывода"""
+    """Rangli chiqarish uchun ANSI kodlar"""
     GREEN = '\033[92m'      # Success
     RED = '\033[91m'        # Error/Critical
     YELLOW = '\033[93m'     # Warning/At Risk
@@ -14,7 +14,7 @@ class ANSIColors:
     
     @staticmethod
     def is_supported():
-        """Проверка поддержки ANSI цветов"""
+        """ANSI ranglar qo'llab-quvvatlashini tekshirish"""
         return sys.stdout.isatty() and os.getenv('TERM') != 'dumb'
 
 class ConsoleIO:
@@ -34,13 +34,13 @@ class ConsoleIO:
 
     @staticmethod
     def show_status(message, status_type="info"):
-        """Красивые уведомления с ANSI цветами"""
+        """ANSI ranglar bilan chiroyli xabarnomalar"""
         themes = {
-            "ok": ("✅ [УСПЕХ]", ANSIColors.GREEN),
-            "error": ("❌ [ОШИБКА]", ANSIColors.RED),
-            "info": ("ℹ️ [ИНФО]", ANSIColors.BLUE),
-            "warn": ("⚠️ [ПРЕДУПРЕЖДЕНИЕ]", ANSIColors.YELLOW),
-            "critical": ("🔴 [КРИТИЧНО]", ANSIColors.RED + ANSIColors.BOLD)
+            "ok": ("✅ [MUVAFFAQIYAT]", ANSIColors.GREEN),
+            "error": ("❌ [XATO]", ANSIColors.RED),
+            "info": ("ℹ️ [MA'LUMOT]", ANSIColors.BLUE),
+            "warn": ("⚠️ [OGOHLANTIRISH]", ANSIColors.YELLOW),
+            "critical": ("🔴 [KRITIK]", ANSIColors.RED + ANSIColors.BOLD)
         }
         
         prefix, color = themes.get(status_type, ("•", ""))
@@ -51,22 +51,22 @@ class ConsoleIO:
 
     @staticmethod
     def show_message(message):
-        """Показывает сообщение об успехе"""
+        """Muvaffaqiyat xabarni ko'rsatadi"""
         ConsoleIO.show_status(message, "ok")
 
     @staticmethod
     def show_error(message):
-        """Показывает сообщение об ошибке"""
+        """Xato xabarni ko'rsatadi"""
         ConsoleIO.show_status(message, "error")
 
     @staticmethod
     def show_warning(message):
-        """Показывает предупреждение"""
+        """Ogohlantirish ko'rsatadi"""
         ConsoleIO.show_status(message, "warn")
 
     @staticmethod
     def show_critical(message):
-        """Показывает критическое сообщение"""
+        """Kritik xabarni ko'rsatadi"""
         ConsoleIO.show_status(message, "critical")
 
     @staticmethod
@@ -74,47 +74,47 @@ class ConsoleIO:
         return input(f"  > {prompt}: ").strip()
 
     @staticmethod
-    def confirm_action(message="Вы уверены?"):
-        """Требует подтверждения (y/n) для критических операций"""
+    def confirm_action(message="Ishonchingiz komilmi?"):
+        """Tasdiqlash talab qiladi (y/n)"""
         while True:
             response = ConsoleIO.get_input(f"{message} (y/n)").lower().strip()
-            if response in ['y', 'yes', 'д', 'да']:
+            if response in ['y', 'yes', 'ha', 'ha']:
                 return True
-            elif response in ['n', 'no', 'н', 'нет']:
+            elif response in ['n', 'no', 'yo\'q', 'yoq']:
                 return False
             else:
-                ConsoleIO.show_error("Пожалуйста, введите 'y' или 'n'")
+                ConsoleIO.show_error("Iltimos, 'y' yoki 'n' kiriting")
 
     @staticmethod
     def draw_table(headers, data, highlight_rows=None):
-        """Рисует ровную таблицу любой ширины с поддержкой подсветки строк"""
+        """Qatorlarni yoritish bilan har qanday kenglikdagi tekis jadval chizadi"""
         if not data:
-            print("\n   --- Записи не найдены ---")
+            print("\n   --- Yozuvlar topilmadi ---")
             return
 
-        # Вычисляем ширину колонок
+        # Ustunlar kengligini hisoblaymiz
         widths = [len(h) for h in headers]
         for row in data:
             for i, cell in enumerate(row):
                 widths[i] = max(widths[i], len(str(cell)))
 
-        # Рисуем разделитель
+        # Ajratuvchini chizamiz
         sep = "+" + "+".join("-" * (w + 2) for w in widths) + "+"
 
         print("\n" + sep)
-        # Заголовок
+        # Sarlavha
         header_color = ANSIColors.CYAN if ConsoleIO._colors_enabled else ""
         reset = ANSIColors.RESET if ConsoleIO._colors_enabled else ""
         head_str = "|" + "|".join(f" {h:<{widths[i]}} " for i, h in enumerate(headers)) + "|"
         print(f"{header_color}{head_str}{reset}")
         print(sep)
 
-        # Данные
+        # Ma'lumotlar
         highlight_rows = highlight_rows or []
         for idx, row in enumerate(data):
             row_str = "|" + "|".join(f" {str(cell):<{widths[i]}} " for i, cell in enumerate(row)) + "|"
             
-            # Подсветка строк (например, для студентов "At Risk")
+            # Qatorlarni yoritish (masalan, talabalar uchun "At Risk")
             if idx in highlight_rows and ConsoleIO._colors_enabled:
                 print(f"{ANSIColors.YELLOW}{row_str}{ANSIColors.RESET}")
             else:
@@ -123,12 +123,12 @@ class ConsoleIO:
 
     @staticmethod
     def draw_progress_bar(value, max_value=100, length=20, label=""):
-        """Рисует прогресс-бар [█████-----] 50%"""
+        """Progress bar chizadi [█████-----] 50%"""
         percent = min(100, max(0, (value / max_value) * 100))
         filled_len = int(length * percent // 100)
         bar = "█" * filled_len + "░" * (length - filled_len)
         
-        # Цвет в зависимости от процента
+        # Foizga qarab rang
         if ConsoleIO._colors_enabled:
             if percent >= 80:
                 color = ANSIColors.GREEN
@@ -145,7 +145,7 @@ class ConsoleIO:
 
     @staticmethod
     def draw_trend(old_avg, new_avg):
-        """Рисует индикатор тренда (📈/📉/↔️)"""
+        """Trend ko'rsatkichini chizadi (📈/📉/↔️)"""
         if new_avg > old_avg:
             trend = "📈"
             color = ANSIColors.GREEN if ConsoleIO._colors_enabled else ""
@@ -161,7 +161,7 @@ class ConsoleIO:
 
     @staticmethod
     def show_notice_board(announcements):
-        """Отображает доску объявлений ярким блоком"""
+        """E'lonlar doskasini ko'rsatadi"""
         if not announcements:
             return
         
@@ -169,7 +169,8 @@ class ConsoleIO:
         reset = ANSIColors.RESET if ConsoleIO._colors_enabled else ""
         
         print(f"\n{color}{'=' * 60}{reset}")
-        print(f"{color}║{'ДОСКА ОБЪЯВЛЕНИЙ':^58}║{reset}")
+        elonlar_doskasi = "E'LONLAR DOSKASI"
+        print(f"{color}║{elonlar_doskasi:^58}║{reset}")
         print(f"{color}{'=' * 60}{reset}")
         
         for ann in announcements:

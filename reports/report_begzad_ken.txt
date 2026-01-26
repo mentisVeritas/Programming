@@ -1,10 +1,10 @@
-ОТЧЕТ О ПРОГРЕССЕ СТУДЕНТА
+TALABA PROGRESSI HAQIDA HISOBOT
 ==============================
-Студент: Kenesbaev Begzad
-Средний балл: 93.73
-Посещаемость: 100.0%
+Talaba: Kenesbaev Begzad
+O'rtacha baho: 93.96
+Davomat: 100.0%
 ------------------------------
-Детальные оценки:
+Batafsil baholar:
 - Fundamentals of Artificial Intelligence and Intelligence Systems: 95 (2024-09-11)
 - Fundamentals of Artificial Intelligence and Intelligence Systems: 92 (2024-09-18)
 - Fundamentals of Artificial Intelligence and Intelligence Systems: 90 (2024-09-25)
@@ -31,3 +31,4 @@
 - Programming (AI Practice): 93 (2024-10-01)
 - Programming (AI Practice): 97 (2024-10-11)
 - Programming (AI Practice): 95 (2024-10-21)
+- Programming (AI Practice): 100 (2026-01-26)

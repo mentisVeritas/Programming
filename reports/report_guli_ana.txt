@@ -1,0 +1,29 @@
+TALABA PROGRESSI HAQIDA HISOBOT
+==============================
+Talaba: Anasova Guli
+O'rtacha baho: 63.55
+Davomat: 100.0%
+------------------------------
+Batafsil baholar:
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 55 (2024-09-11)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 50 (2024-09-18)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 45 (2024-09-25)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 50 (2024-10-02)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 62 (2024-10-31)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 58 (2024-11-03)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 60 (2024-11-06)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 44 (2024-09-21)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 42 (2024-10-01)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 40 (2024-10-11)
+- Programming (AI Practice): 77 (2024-09-11)
+- Programming (AI Practice): 72 (2024-09-18)
+- Programming (AI Practice): 67 (2024-09-25)
+- Programming (AI Practice): 72 (2024-10-02)
+- Programming (AI Practice): 82 (2024-10-31)
+- Programming (AI Practice): 77 (2024-11-03)
+- Programming (AI Practice): 72 (2024-11-06)
+- Programming (AI Practice): 80 (2024-12-10)
+- Programming (AI Practice): 75 (2024-12-12)
+- Programming (AI Practice): 77 (2024-09-21)
+- Programming (AI Practice): 72 (2024-10-01)
+- Programming (AI Practice): 69 (2024-10-11)

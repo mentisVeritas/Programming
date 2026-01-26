@@ -1,0 +1,24 @@
+TALABA PROGRESSI HAQIDA HISOBOT
+==============================
+Talaba: Qahhoraliyev Bahodir
+O'rtacha baho: 83.12
+Davomat: 90.3%
+------------------------------
+Batafsil baholar:
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 77 (2024-10-31)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 73 (2024-11-03)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 75 (2024-11-06)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 72 (2024-12-10)
+- Fundamentals of Artificial Intelligence and Intelligence Systems: 68 (2024-12-12)
+- Programming (AI Practice): 90 (2024-09-11)
+- Programming (AI Practice): 85 (2024-09-18)
+- Programming (AI Practice): 80 (2024-09-25)
+- Programming (AI Practice): 85 (2024-10-02)
+- Programming (AI Practice): 95 (2024-10-31)
+- Programming (AI Practice): 90 (2024-11-03)
+- Programming (AI Practice): 85 (2024-11-06)
+- Programming (AI Practice): 93 (2024-12-10)
+- Programming (AI Practice): 88 (2024-12-12)
+- Programming (AI Practice): 90 (2024-09-21)
+- Programming (AI Practice): 85 (2024-10-01)
+- Programming (AI Practice): 82 (2024-10-11)

@@ -5,19 +5,19 @@ from common.exceptions import AuthenticationError
 class AuthService:
     def __init__(self, user_repo):
         """
-        Сервис отвечает за чистую логику проверки данных.
-        Он не знает о консоли или JSON файлах напрямую,
-        он работает с репозиторием.
+        Xizmat ma'lumotlarni tekshirishning sof mantiqiga javob beradi.
+        U konsol yoki JSON fayllar haqida to'g'ridan-to'g'ri bilmaydi,
+        u repozitoriy bilan ishlaydi.
         """
         self.user_repo = user_repo
 
     def authenticate(self, username, password):
-        # Ищем пользователя через репозиторий
+        # Repozitoriy orqali foydalanuvchini qidiramiz
         user = self.user_repo.find_by_username(username)
 
-        # Проверяем пароль (используем метод объекта User для инкапсуляции)
+        # Parolni tekshiramiz (inkapsulyatsiya uchun User obyekti metodidan foydalanamiz)
         if user and user.check_password(password):
             return user
 
-        # Если не нашли или пароль не совпал — кидаем кастомную ошибку
-        raise AuthenticationError("Неверное имя пользователя или пароль!")
+        # Agar topilmasa yoki parol mos kelmasa — xato tashlaymiz
+        raise AuthenticationError("Noto'g'ri foydalanuvchi nomi yoki parol!")

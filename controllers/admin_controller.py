@@ -29,37 +29,37 @@ class AdminController:
         self.current_user = user
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header("║ ПАНЕЛЬ АДМИНИСТРАТОРА ║")
-            print("1. Управление пользователями")
-            print("2. Управление группами")
-            print("3. Управление предметами")
-            print("4. Управление учебными планами")
-            print("5. Доска объявлений")
-            print("6. Глобальная статистика")
-            print("7. Просмотр логов")
-            print("8. Резервное копирование БД")
-            print("9. Миграция паролей в хеши")
-            print("0. Вернуться в главное меню")
+            ConsoleIO.show_header("║ ADMINISTRATOR PANELI ║")
+            print("1. Foydalanuvchilarni boshqarish")
+            print("2. Guruhlarni boshqarish")
+            print("3. Fanlarni boshqarish")
+            print("4. O'quv rejalarini boshqarish")
+            print("5. E'lonlar doskasi")
+            print("6. Global statistika")
+            print("7. Loglarni ko'rish")
+            print("8. Ma'lumotlar bazasini zaxiralash")
+            print("9. Parollarni xeshga o'tkazish")
+            print("0. Asosiy menyuga qaytish")
 
-            choice = ConsoleIO.get_input("Выберите опцию")
+            choice = ConsoleIO.get_input("Variantni tanlang")
 
-            # Логируем выбор пункта меню
+            # Menyu tanlovini loglaymiz
             menu_actions = {
-                "1": "Открыто меню управления пользователями",
-                "2": "Открыто меню управления группами",
-                "3": "Открыто меню управления предметами",
-                "4": "Открыто меню управления учебными планами",
-                "5": "Открыто меню управления доской объявлений",
-                "6": "Просмотр глобальной статистики",
-                "7": "Просмотр системных логов",
-                "8": "Создание резервной копии базы данных",
-                "9": "Миграция паролей в хешированный формат"
+                "1": "Foydalanuvchilarni boshqarish menyusi ochildi",
+                "2": "Guruhlarni boshqarish menyusi ochildi",
+                "3": "Fanlarni boshqarish menyusi ochildi",
+                "4": "O'quv rejalarini boshqarish menyusi ochildi",
+                "5": "E'lonlar doskasini boshqarish menyusi ochildi",
+                "6": "Global statistikani ko'rish",
+                "7": "Tizim loglarini ko'rish",
+                "8": "Ma'lumotlar bazasining zaxira nusxasini yaratish",
+                "9": "Parollarni xeshli formatga o'tkazish"
             }
             if choice in menu_actions:
                 import datetime
                 with open("logs.txt", "a", encoding="utf-8") as f:
                     time_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-                    user_name = user.username if user and hasattr(user, 'username') else "Неизвестно"
+                    user_name = user.username if user and hasattr(user, 'username') else "Noma'lum"
                     f.write(f"[{time_str}] User: {user_name} | Action: {menu_actions[choice]}\n")
 
             if choice == "1":
@@ -84,18 +84,18 @@ class AdminController:
                 break
 
     def _manage_users(self):
-        """Полное управление пользователями: просмотр, добавление, удаление, редактирование, сброс пароля"""
+        """Foydalanuvchilarni to'liq boshqarish: ko'rish, qo'shish, o'chirish, tahrirlash, parolni qayta tiklash"""
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header("Управление пользователями")
-            print("1. Просмотр пользователей")
-            print("2. Зарегистрировать пользователя")
-            print("3. Редактировать пользователя")
-            print("4. Удалить пользователя")
-            print("5. Сбросить пароль")
-            print("0. Назад")
+            ConsoleIO.show_header("Foydalanuvchilarni boshqarish")
+            print("1. Foydalanuvchilarni ko'rish")
+            print("2. Foydalanuvchini ro'yxatdan o'tkazish")
+            print("3. Foydalanuvchini tahrirlash")
+            print("4. Foydalanuvchini o'chirish")
+            print("5. Parolni qayta tiklash")
+            print("0. Orqaga")
 
-            choice = ConsoleIO.get_input("Выберите опцию")
+            choice = ConsoleIO.get_input("Variantni tanlang")
 
             if choice == "1":
                 self._view_users()
@@ -110,24 +110,24 @@ class AdminController:
             elif choice == "0":
                 break
 
-    @log_action(action_description="Просмотр списка пользователей")
+    @log_action(action_description="Foydalanuvchilar ro'yxatini ko'rish")
     def _view_users(self):
         users = self.user_repo.get_all()
         if not users:
-            ConsoleIO.show_warning("В системе не найдено пользователей.")
-            input("\nНажмите Enter для возврата...")
+            ConsoleIO.show_warning("Tizimda foydalanuvchilar topilmadi.")
+            input("\nQaytish uchun Enter tugmasini bosing...")
             return
 
-        headers = ["ID", "Роль", "Имя пользователя", "Полное имя", "Группа/Предметы"]
-        role_names = {"Admin": "Администратор", "Teacher": "Учитель", "Student": "Студент"}
+        headers = ["ID", "Rol", "Foydalanuvchi nomi", "To'liq ism", "Guruh/Fanlar"]
+        role_names = {"Admin": "Administrator", "Teacher": "O'qituvchi", "Student": "Talaba"}
         data = []
         for u in users:
             extra_info = ""
             if u.role == "Student" and u.group_id:
                 group = self.group_repo.get_by_id(u.group_id) if self.group_repo else None
-                extra_info = f"{group.name if group else 'Не найдена'}"
+                extra_info = f"{group.name if group else 'Topilmadi'}"
             elif u.role == "Teacher":
-                # Показываем названия предметов и групп
+                # Fanlar va guruhlar nomlarini ko'rsatamiz
                 subjects_names = []
                 if u.assigned_subjects and self.subject_repo:
                     for subj_id in u.assigned_subjects:
@@ -145,99 +145,99 @@ class AdminController:
                 if subjects_names or groups_names:
                     parts = []
                     if groups_names:
-                        parts.append(f"Группы: {', '.join(groups_names)}")
+                        parts.append(f"Guruhlar: {', '.join(groups_names)}")
                     if subjects_names:
-                        parts.append(f"Предметы: {', '.join(subjects_names)}")
+                        parts.append(f"Fanlar: {', '.join(subjects_names)}")
                     extra_info = " | ".join(parts)
                 else:
-                    extra_info = "Не назначено"
+                    extra_info = "Tayinlanmagan"
             data.append([u.id, role_names.get(u.role, u.role), u.username, u.full_name, extra_info])
         ConsoleIO.draw_table(headers, data)
-        input("\nНажмите Enter для возврата...")
+        input("\nQaytish uchun Enter tugmasini bosing...")
 
-    @log_action(action_description="Регистрация нового пользователя")
+    @log_action(action_description="Yangi foydalanuvchini ro'yxatdan o'tkazish")
     def _register_user(self):
-        ConsoleIO.show_header("Регистрация нового пользователя")
+        ConsoleIO.show_header("Yangi foydalanuvchini ro'yxatdan o'tkazish")
         existing_users = self.user_repo.get_all()
 
-        # Выбор роли
-        print("Выберите роль:")
-        print("1. Администратор")
-        print("2. Учитель")
-        print("3. Студент")
-        role_choice = ConsoleIO.get_input("Роль (1-3)")
+        # Rolni tanlash
+        print("Rolni tanlang:")
+        print("1. Administrator")
+        print("2. O'qituvchi")
+        print("3. Talaba")
+        role_choice = ConsoleIO.get_input("Rol (1-3)")
 
         role_map = {"1": "Admin", "2": "Teacher", "3": "Student"}
         if role_choice not in role_map:
-            ConsoleIO.show_error("Неверный выбор роли.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Noto'g'ri rol tanlovi.")
+            input("Enter tugmasini bosing...")
             return
 
         role = role_map[role_choice]
 
-        # Ввод логина
+        # Login kiritish
         while True:
-            username = ConsoleIO.get_input("Имя пользователя (мин. 3 символа)")
+            username = ConsoleIO.get_input("Foydalanuvchi nomi (min. 3 belgi)")
             if Validator.is_valid_username(username, existing_users):
                 break
-            ConsoleIO.show_error("Имя пользователя слишком короткое или уже существует!")
+            ConsoleIO.show_error("Foydalanuvchi nomi juda qisqa yoki allaqachon mavjud!")
 
-        # Ввод пароля
-        password = ConsoleIO.get_input("Пароль")
+        # Parol kiritish
+        password = ConsoleIO.get_input("Parol")
 
-        # Ввод полного имени
-        full_name = ConsoleIO.get_input("Полное имя")
+        # To'liq ism kiritish
+        full_name = ConsoleIO.get_input("To'liq ism")
 
-        # Генерация ID
+        # ID yaratish
         max_id = max([u.id for u in existing_users]) if existing_users else 0
         new_id = max_id + 1
 
-        # Создание пользователя с поддержкой новых полей
+        # Yangi maydonlar bilan foydalanuvchi yaratish
         if role == "Admin":
             new_user = Admin(new_id, username, password, full_name)
         elif role == "Teacher":
-            # Для учителя можно назначить группы и предметы позже
+            # O'qituvchi uchun guruhlar va fanlarni keyinroq tayinlash mumkin
             new_user = Teacher(new_id, username, password, full_name, [], [])
         else:
-            # Для студента можно назначить группу позже
+            # Talaba uchun guruhni keyinroq tayinlash mumkin
             group_id = None
             if self.group_repo:
                 groups = self.group_repo.get_all()
                 if groups:
-                    headers = ["ID", "Название группы"]
+                    headers = ["ID", "Guruh nomi"]
                     data = [[g.id, g.name] for g in groups]
                     ConsoleIO.draw_table(headers, data)
-                    group_input = ConsoleIO.get_input("Введите ID группы (или нажмите Enter, чтобы пропустить)")
+                    group_input = ConsoleIO.get_input("Guruh ID kiriting (yoki o'tkazib yuborish uchun Enter bosing)")
                     if group_input and group_input.isdigit():
                         group_id = int(group_input)
             new_user = Student(new_id, username, password, full_name, group_id)
 
         self.user_repo.add(new_user)
-        role_names = {"Admin": "Администратор", "Teacher": "Учитель", "Student": "Студент"}
-        ConsoleIO.show_message(f"Пользователь '{username}' успешно зарегистрирован как {role_names.get(role, role)}.")
-        input("Нажмите Enter...")
+        role_names = {"Admin": "Administrator", "Teacher": "O'qituvchi", "Student": "Talaba"}
+        ConsoleIO.show_message(f"Foydalanuvchi '{username}' muvaffaqiyatli ro'yxatdan o'tkazildi {role_names.get(role, role)} sifatida.")
+        input("Enter tugmasini bosing...")
 
-    @log_action(action_description="Редактирование пользователя")
+    @log_action(action_description="Foydalanuvchini tahrirlash")
     def _edit_user(self):
-        """Редактирование пользователя: изменение имени, группы (для студентов), групп и предметов (для учителей)"""
-        ConsoleIO.show_header("Редактирование пользователя")
+        """Foydalanuvchini tahrirlash: ism, guruh (talabalar uchun), guruhlar va fanlar (o'qituvchilar uchun) o'zgartirish"""
+        ConsoleIO.show_header("Foydalanuvchini tahrirlash")
         users = self.user_repo.get_all()
         
         if not users:
-            ConsoleIO.show_warning("Пользователи не найдены.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Foydalanuvchilar topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
-        headers = ["ID", "Роль", "Имя пользователя", "Полное имя", "Группа/Предметы"]
-        role_names = {"Admin": "Администратор", "Teacher": "Учитель", "Student": "Студент"}
+        headers = ["ID", "Rol", "Foydalanuvchi nomi", "To'liq ism", "Guruh/Fanlar"]
+        role_names = {"Admin": "Administrator", "Teacher": "O'qituvchi", "Student": "Talaba"}
         data = []
         for u in users:
             extra_info = ""
             if u.role == "Student" and u.group_id:
                 group = self.group_repo.get_by_id(u.group_id) if self.group_repo else None
-                extra_info = f"{group.name if group else 'Не найдена'}"
+                extra_info = f"{group.name if group else 'Topilmadi'}"
             elif u.role == "Teacher":
-                # Показываем названия предметов и групп
+                # Fanlar va guruhlar nomlarini ko'rsatamiz
                 subjects_names = []
                 if u.assigned_subjects and self.subject_repo:
                     for subj_id in u.assigned_subjects:
@@ -255,57 +255,57 @@ class AdminController:
                 if subjects_names or groups_names:
                     parts = []
                     if groups_names:
-                        parts.append(f"Группы: {', '.join(groups_names)}")
+                        parts.append(f"Guruhlar: {', '.join(groups_names)}")
                     if subjects_names:
-                        parts.append(f"Предметы: {', '.join(subjects_names)}")
+                        parts.append(f"Fanlar: {', '.join(subjects_names)}")
                     extra_info = " | ".join(parts)
                 else:
-                    extra_info = "Не назначено"
+                    extra_info = "Tayinlanmagan"
             data.append([u.id, role_names.get(u.role, u.role), u.username, u.full_name, extra_info])
         ConsoleIO.draw_table(headers, data)
 
-        user_id = ConsoleIO.get_input("Введите ID пользователя для редактирования")
+        user_id = ConsoleIO.get_input("Tahrirlash uchun foydalanuvchi ID kiriting")
         user = self.user_repo.get_by_id(user_id)
 
         if not user:
-            ConsoleIO.show_error(f"Пользователь с ID {user_id} ({user_id}) не найден.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error(f"ID {user_id} ({user_id}) bo'lgan foydalanuvchi topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
-        ConsoleIO.show_header(f"Редактирование: {user.full_name} ({role_names.get(user.role, user.role)})")
+        ConsoleIO.show_header(f"Tahrirlash: {user.full_name} ({role_names.get(user.role, user.role)})")
         
-        # Показываем текущую информацию
-        print(f"Текущее имя пользователя: {user.username}")
-        print(f"Текущее полное имя: {user.full_name}")
-        print(f"Текущая роль: {role_names.get(user.role, user.role)}")
+        # Joriy ma'lumotlarni ko'rsatamiz
+        print(f"Joriy foydalanuvchi nomi: {user.username}")
+        print(f"Joriy to'liq ism: {user.full_name}")
+        print(f"Joriy rol: {role_names.get(user.role, user.role)}")
         
-        # Изменение username
-        new_username = ConsoleIO.get_input("Новое имя пользователя (или Enter, чтобы оставить без изменений)")
+        # Username o'zgartirish
+        new_username = ConsoleIO.get_input("Yangi foydalanuvchi nomi (yoki o'zgartirmaslik uchun Enter bosing)")
         if new_username:
-            # Проверяем уникальность username
+            # Usernamening noyobligini tekshiramiz
             existing_users = self.user_repo.get_all()
             if any(u.username == new_username and u.id != user.id for u in existing_users):
-                ConsoleIO.show_error("Имя пользователя уже занято!")
-                input("Нажмите Enter...")
+                ConsoleIO.show_error("Foydalanuvchi nomi allaqachon band!")
+                input("Enter tugmasini bosing...")
                 return
             if len(new_username) < 3:
-                ConsoleIO.show_error("Имя пользователя должно содержать минимум 3 символа!")
-                input("Нажмите Enter...")
+                ConsoleIO.show_error("Foydalanuvchi nomi kamida 3 ta belgidan iborat bo'lishi kerak!")
+                input("Enter tugmasini bosing...")
                 return
             user.username = new_username
         
-        # Изменение полного имени
-        new_full_name = ConsoleIO.get_input("Новое полное имя (или Enter, чтобы оставить без изменений)")
+        # To'liq ismni o'zgartirish
+        new_full_name = ConsoleIO.get_input("Yangi to'liq ism (yoki o'zgartirmaslik uchun Enter bosing)")
         if new_full_name:
             user.full_name = new_full_name
 
-        # Изменение роли
-        print("\nИзменить роль?")
-        print("1. Администратор")
-        print("2. Учитель")
-        print("3. Студент")
-        print("0. Оставить без изменений")
-        role_choice = ConsoleIO.get_input("Выберите опцию (0-3)")
+        # Rolni o'zgartirish
+        print("\nRolni o'zgartirish?")
+        print("1. Administrator")
+        print("2. O'qituvchi")
+        print("3. Talaba")
+        print("0. O'zgartirmaslik")
+        role_choice = ConsoleIO.get_input("Variantni tanlang (0-3)")
         
         role_changed = False
         if role_choice in ["1", "2", "3"]:
@@ -316,113 +316,113 @@ class AdminController:
                 role_changed = True
                 old_role = user.role
                 
-                # Сохраняем текущие данные
+                # Joriy ma'lumotlarni saqlaymiz
                 password_hash = user.get_password_hash()
                 username = user.username
                 full_name = user.full_name
                 needs_change = user.needs_password_change
                 
-                # При смене роли создаем новый объект правильного типа
-                # НЕ удаляем данные (оценки, посещаемость) - они привязаны к user.id и сохранятся
+                # Rol o'zgarganda to'g'ri turdagi yangi obyekt yaratamiz
+                # Ma'lumotlarni O'CHIRMAYMIZ (baholar, davomat) - ular user.id ga bog'langan va saqlanadi
                 if new_role == "Admin":
                     from domain.admin import Admin
                     user = Admin(user.id, username, password_hash, full_name, needs_change)
                 elif new_role == "Teacher":
                     from domain.teacher import Teacher
-                    # Сохраняем существующие группы и предметы, если они есть
+                    # Mavjud guruhlar va fanlarni saqlaymiz, agar mavjud bo'lsa
                     assigned_groups = getattr(user, 'assigned_groups', []) or []
                     assigned_subjects = getattr(user, 'assigned_subjects', []) or []
                     user = Teacher(user.id, username, password_hash, full_name, assigned_subjects, assigned_groups, needs_change)
                 elif new_role == "Student":
                     from domain.student import Student
-                    # Сохраняем group_id, если он есть
+                    # group_id ni saqlaymiz, agar mavjud bo'lsa
                     group_id = getattr(user, 'group_id', None)
                     user = Student(user.id, username, password_hash, full_name, group_id, needs_change)
                 
-                ConsoleIO.show_status(f"Роль изменена с {role_names.get(old_role, old_role)} на {role_names.get(new_role, new_role)}. Данные пользователя (оценки, посещаемость) сохранены и будут доступны при возврате роли.", "info")
+                ConsoleIO.show_status(f"Rol {role_names.get(old_role, old_role)}dan {role_names.get(new_role, new_role)}ga o'zgartirildi. Foydalanuvchi ma'lumotlari (baholar, davomat) saqlanib, rol qaytarilganda mavjud bo'ladi.", "info")
 
-        # Для студентов: изменение группы
+        # Talabalar uchun: guruhni o'zgartirish
         if user.role == "Student":
             if self.group_repo:
-                # Показываем текущую группу
+                # Joriy guruhni ko'rsatamiz
                 if user.group_id:
                     current_group = self.group_repo.get_by_id(user.group_id)
                     if current_group:
-                        print(f"\nТекущая группа:")
-                        headers = ["ID", "Название"]
+                        print(f"\nJoriy guruh:")
+                        headers = ["ID", "Nomi"]
                         data = [[current_group.id, current_group.name]]
                         ConsoleIO.draw_table(headers, data)
                     else:
-                        print(f"\nТекущая группа: Не назначена (ID {user.group_id} не найден)")
+                        print(f"\nJoriy guruh: Tayinlanmagan (ID {user.group_id} topilmadi)")
                 else:
-                    print(f"\nТекущая группа: Не назначена")
+                    print(f"\nJoriy guruh: Tayinlanmagan")
                 
-                # Спрашиваем, хочет ли пользователь изменить группу
-                change_group = ConsoleIO.get_input("Изменить группу? (y/n)")
+                # Foydalanuvchi guruhni o'zgartirmoqchi yoki yo'qligini so'raymiz
+                change_group = ConsoleIO.get_input("Guruhni o'zgartirish? (y/n)")
                 if change_group.lower() == "y":
                     groups = self.group_repo.get_all()
                     if groups:
-                        print("\nДоступные группы:")
-                        headers = ["ID", "Название"]
+                        print("\nMavjud guruhlar:")
+                        headers = ["ID", "Nomi"]
                         data = [[g.id, g.name] for g in groups]
                         ConsoleIO.draw_table(headers, data)
-                        group_input = ConsoleIO.get_input("Введите новый ID группы (или Enter, чтобы убрать группу)")
+                        group_input = ConsoleIO.get_input("Yangi guruh ID kiriting (yoki guruhni olib tashlash uchun Enter bosing)")
                         if group_input:
                             if group_input.isdigit():
                                 new_group_id = int(group_input)
                                 if self.group_repo.get_by_id(new_group_id):
                                     user.group_id = new_group_id
                                     group = self.group_repo.get_by_id(new_group_id)
-                                    ConsoleIO.show_message(f"Группа изменена на '{group.name}' (ID: {new_group_id}: {group.name}).")
+                                    ConsoleIO.show_message(f"Guruh '{group.name}' ga o'zgartirildi (ID: {new_group_id}: {group.name}).")
                                 else:
                                     group = self.group_repo.get_by_id(new_group_id) if self.group_repo else None
-                                    ConsoleIO.show_error(f"Группа с ID {new_group_id} ({group.name if group else 'не найдена'}) не найдена.")
-                                    input("Нажмите Enter...")
+                                    ConsoleIO.show_error(f"ID {new_group_id} ({group.name if group else 'topilmadi'}) bo'lgan guruh topilmadi.")
+                                    input("Enter tugmasini bosing...")
                                     return
                             else:
-                                ConsoleIO.show_error("Неверный ID группы.")
-                                input("Нажмите Enter...")
+                                ConsoleIO.show_error("Noto'g'ri guruh ID.")
+                                input("Enter tugmasini bosing...")
                                 return
                         else:
-                            # Убираем группу
+                            # Guruhni olib tashlaymiz
                             user.group_id = None
-                            ConsoleIO.show_message("Группа удалена.")
+                            ConsoleIO.show_message("Guruh olib tashlandi.")
                     else:
-                        ConsoleIO.show_warning("Нет доступных групп.")
+                        ConsoleIO.show_warning("Mavjud guruhlar yo'q.")
 
-        # Для учителей: управление группами и предметами
+        # O'qituvchilar uchun: guruhlar va fanlarni boshqarish
         elif user.role == "Teacher":
             if self.group_repo and self.subject_repo:
-                # Управление группами
-                # Показываем текущие группы с названиями
+                # Guruhlarni boshqarish
+                # Joriy guruhlarni nomlari bilan ko'rsatamiz
                 if user.assigned_groups:
-                    print("\nТекущие группы:")
+                    print("\nJoriy guruhlar:")
                     current_groups_data = []
                     for group_id in user.assigned_groups:
                         group = self.group_repo.get_by_id(group_id)
                         if group:
                             current_groups_data.append([group.id, group.name])
                     if current_groups_data:
-                        headers = ["ID", "Название"]
+                        headers = ["ID", "Nomi"]
                         ConsoleIO.draw_table(headers, current_groups_data)
                 else:
-                    print("\nТекущие группы: Нет")
+                    print("\nJoriy guruhlar: Yo'q")
                 
                 groups = self.group_repo.get_all()
                 if groups:
-                    print("\n1. Добавить группу")
-                    print("2. Удалить группу")
-                    group_choice = ConsoleIO.get_input("Выберите опцию (или Enter, чтобы пропустить)")
+                    print("\n1. Guruh qo'shish")
+                    print("2. Guruhni o'chirish")
+                    group_choice = ConsoleIO.get_input("Variantni tanlang (yoki o'tkazib yuborish uchun Enter bosing)")
                     
                     if group_choice == "1":
-                        # Показываем только группы, которые еще не добавлены
+                        # Faqat hali qo'shilmagan guruhlarni ko'rsatamiz
                         available_groups = [g for g in groups if g.id not in (user.assigned_groups or [])]
                         if available_groups:
-                            print("\nДоступные группы для добавления:")
-                            headers = ["ID", "Название"]
+                            print("\nQo'shish uchun mavjud guruhlar:")
+                            headers = ["ID", "Nomi"]
                             data = [[g.id, g.name] for g in available_groups]
                             ConsoleIO.draw_table(headers, data)
-                            group_id_input = ConsoleIO.get_input("Введите ID группы для добавления")
+                            group_id_input = ConsoleIO.get_input("Qo'shish uchun guruh ID kiriting")
                             if group_id_input and group_id_input.isdigit():
                                 group_id = int(group_id_input)
                                 if self.group_repo.get_by_id(group_id):
@@ -431,67 +431,67 @@ class AdminController:
                                             user.assigned_groups = []
                                         user.assigned_groups.append(group_id)
                                         group = self.group_repo.get_by_id(group_id)
-                                        ConsoleIO.show_message(f"Группа '{group.name}' (ID: {group_id}: {group.name}) добавлена.")
+                                        ConsoleIO.show_message(f"Guruh '{group.name}' (ID: {group_id}: {group.name}) qo'shildi.")
                                     else:
-                                        ConsoleIO.show_warning("Группа уже прикреплена.")
+                                        ConsoleIO.show_warning("Guruh allaqachon biriktirilgan.")
                                 else:
-                                    ConsoleIO.show_error("Группа не найдена.")
+                                    ConsoleIO.show_error("Guruh topilmadi.")
                         else:
-                            ConsoleIO.show_warning("Нет доступных групп для добавления.")
+                            ConsoleIO.show_warning("Qo'shish uchun mavjud guruhlar yo'q.")
                     elif group_choice == "2":
-                        # Показываем только группы, которые уже добавлены
+                        # Faqat allaqachon qo'shilgan guruhlarni ko'rsatamiz
                         if user.assigned_groups:
-                            print("\nГруппы для удаления:")
+                            print("\nO'chirish uchun guruhlar:")
                             groups_to_remove = []
                             for group_id in user.assigned_groups:
                                 group = self.group_repo.get_by_id(group_id)
                                 if group:
                                     groups_to_remove.append([group.id, group.name])
                             if groups_to_remove:
-                                headers = ["ID", "Название"]
+                                headers = ["ID", "Nomi"]
                                 ConsoleIO.draw_table(headers, groups_to_remove)
-                                group_id_input = ConsoleIO.get_input("Введите ID группы для удаления")
+                                group_id_input = ConsoleIO.get_input("O'chirish uchun guruh ID kiriting")
                                 if group_id_input and group_id_input.isdigit():
                                     group_id = int(group_id_input)
                                     if group_id in user.assigned_groups:
                                         group = self.group_repo.get_by_id(group_id)
                                         user.assigned_groups.remove(group_id)
-                                        ConsoleIO.show_message(f"Группа '{group.name}' (ID: {group_id}: {group.name}) удалена.")
+                                        ConsoleIO.show_message(f"Guruh '{group.name}' (ID: {group_id}: {group.name}) o'chirildi.")
                                     else:
-                                        ConsoleIO.show_error("Группа не прикреплена к этому учителю.")
+                                        ConsoleIO.show_error("Guruh bu o'qituvchiga biriktirilmagan.")
                         else:
-                            ConsoleIO.show_warning("Нет групп для удаления.")
+                            ConsoleIO.show_warning("O'chirish uchun guruhlar yo'q.")
 
-                # Управление предметами
-                # Показываем текущие предметы с названиями
+                # Fanlarni boshqarish
+                # Joriy fanlarni nomlari bilan ko'rsatamiz
                 if user.assigned_subjects:
-                    print("\nТекущие предметы:")
+                    print("\nJoriy fanlar:")
                     current_subjects_data = []
                     for subject_id in user.assigned_subjects:
                         subject = self.subject_repo.get_by_id(subject_id)
                         if subject:
                             current_subjects_data.append([subject.id, subject.name])
                     if current_subjects_data:
-                        headers = ["ID", "Название"]
+                        headers = ["ID", "Nomi"]
                         ConsoleIO.draw_table(headers, current_subjects_data)
                 else:
-                    print("\nТекущие предметы: Нет")
+                    print("\nJoriy fanlar: Yo'q")
                 
                 subjects = self.subject_repo.get_all()
                 if subjects:
-                    print("\n1. Добавить предмет")
-                    print("2. Удалить предмет")
-                    subject_choice = ConsoleIO.get_input("Выберите опцию (или Enter, чтобы пропустить)")
+                    print("\n1. Fan qo'shish")
+                    print("2. Fanni o'chirish")
+                    subject_choice = ConsoleIO.get_input("Variantni tanlang (yoki o'tkazib yuborish uchun Enter bosing)")
                     
                     if subject_choice == "1":
-                        # Показываем только предметы, которые еще не добавлены
+                        # Faqat hali qo'shilmagan fanlarni ko'rsatamiz
                         available_subjects = [s for s in subjects if s.id not in (user.assigned_subjects or [])]
                         if available_subjects:
-                            print("\nДоступные предметы для добавления:")
-                            headers = ["ID", "Название"]
+                            print("\nQo'shish uchun mavjud fanlar:")
+                            headers = ["ID", "Nomi"]
                             data = [[s.id, s.name] for s in available_subjects]
                             ConsoleIO.draw_table(headers, data)
-                            subject_id_input = ConsoleIO.get_input("Введите ID предмета для добавления")
+                            subject_id_input = ConsoleIO.get_input("Qo'shish uchun fan ID kiriting")
                             if subject_id_input and subject_id_input.isdigit():
                                 subject_id = int(subject_id_input)
                                 if self.subject_repo.get_by_id(subject_id):
@@ -500,130 +500,131 @@ class AdminController:
                                             user.assigned_subjects = []
                                         user.assigned_subjects.append(subject_id)
                                         subject = self.subject_repo.get_by_id(subject_id)
-                                        ConsoleIO.show_message(f"Предмет '{subject.name}' (ID: {subject_id}: {subject.name}) добавлен.")
+                                        ConsoleIO.show_message(f"Fan '{subject.name}' (ID: {subject_id}: {subject.name}) qo'shildi.")
                                     else:
-                                        ConsoleIO.show_warning("Предмет уже прикреплен.")
+                                        ConsoleIO.show_warning("Fan allaqachon biriktirilgan.")
                                 else:
-                                    ConsoleIO.show_error("Предмет не найден.")
+                                    ConsoleIO.show_error("Fan topilmadi.")
                         else:
-                            ConsoleIO.show_warning("Нет доступных предметов для добавления.")
+                            ConsoleIO.show_warning("Qo'shish uchun mavjud fanlar yo'q.")
                     elif subject_choice == "2":
-                        # Показываем только предметы, которые уже добавлены
+                        # Faqat allaqachon qo'shilgan fanlarni ko'rsatamiz
                         if user.assigned_subjects:
-                            print("\nПредметы для удаления:")
+                            print("\nO'chirish uchun fanlar:")
                             subjects_to_remove = []
                             for subject_id in user.assigned_subjects:
                                 subject = self.subject_repo.get_by_id(subject_id)
                                 if subject:
                                     subjects_to_remove.append([subject.id, subject.name])
                             if subjects_to_remove:
-                                headers = ["ID", "Название"]
+                                headers = ["ID", "Nomi"]
                                 ConsoleIO.draw_table(headers, subjects_to_remove)
-                                subject_id_input = ConsoleIO.get_input("Введите ID предмета для удаления")
+                                subject_id_input = ConsoleIO.get_input("O'chirish uchun fan ID kiriting")
                                 if subject_id_input and subject_id_input.isdigit():
                                     subject_id = int(subject_id_input)
                                     if subject_id in user.assigned_subjects:
                                         subject = self.subject_repo.get_by_id(subject_id)
                                         user.assigned_subjects.remove(subject_id)
-                                        ConsoleIO.show_message(f"Предмет '{subject.name}' (ID: {subject_id}: {subject.name}) удален.")
+                                        ConsoleIO.show_message(f"Fan '{subject.name}' (ID: {subject_id}: {subject.name}) o'chirildi.")
                                     else:
-                                        ConsoleIO.show_error("Предмет не прикреплен к этому учителю.")
+                                        ConsoleIO.show_error("Fan bu o'qituvchiga biriktirilmagan.")
                         else:
-                            ConsoleIO.show_warning("Нет предметов для удаления.")
+                            ConsoleIO.show_warning("O'chirish uchun fanlar yo'q.")
 
-        # Сохраняем изменения
-        # Если роль изменилась, нужно убедиться, что объект правильного типа
+        # O'zgarishlarni saqlaymiz
+        # Agar rol o'zgarganda, obyekt to'g'ri turda ekanligiga ishonch hosil qilamiz
         self.user_repo.update(user)
-        ConsoleIO.show_message(f"Пользователь '{user.username}' успешно обновлен.")
+        ConsoleIO.show_message(f"Foydalanuvchi '{user.username}' muvaffaqiyatli yangilandi.")
         if role_changed:
-            ConsoleIO.show_status("Примечание: Оценки и посещаемость пользователя сохранены и будут доступны при возврате соответствующей роли.", "info")
-        input("Нажмите Enter...")
+            ConsoleIO.show_status("Eslatma: Foydalanuvchining baholari va davomati saqlanib, tegishli rol qaytarilganda mavjud bo'ladi.", "info")
+        input("Enter tugmasini bosing...")
 
-    @log_action(action_description="Удаление пользователя")
+    @log_action(action_description="Foydalanuvchini o'chirish")
     def _delete_user(self):
-        ConsoleIO.show_header("Удаление пользователя")
+        ConsoleIO.show_header("Foydalanuvchini o'chirish")
         users = self.user_repo.get_all()
         
         if not users:
-            ConsoleIO.show_warning("Нет пользователей для удаления.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("O'chirish uchun foydalanuvchilar yo'q.")
+            input("Enter tugmasini bosing...")
             return
 
-        headers = ["ID", "Роль", "Имя пользователя", "Полное имя"]
-        role_names = {"Admin": "Администратор", "Teacher": "Учитель", "Student": "Студент"}
+        headers = ["ID", "Rol", "Foydalanuvchi nomi", "To'liq ism"]
+        role_names = {"Admin": "Administrator", "Teacher": "O'qituvchi", "Student": "Talaba"}
         data = [[u.id, role_names.get(u.role, u.role), u.username, u.full_name] for u in users]
         ConsoleIO.draw_table(headers, data)
 
-        user_id = ConsoleIO.get_input("Введите ID пользователя для удаления")
+        user_id = ConsoleIO.get_input("O'chirish uchun foydalanuvchi ID kiriting")
         user = self.user_repo.get_by_id(user_id)
 
         if not user:
-            ConsoleIO.show_error(f"Пользователь с ID {user_id} не найден.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error(f"ID {user_id} bo'lgan foydalanuvchi topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Подтверждение
-        confirm = ConsoleIO.get_input(f"Удалить пользователя '{user.username}'? (y/n)").lower()
+        # Tasdiqlash
+        confirm = ConsoleIO.get_input(f"Foydalanuvchini '{user.username}' o'chirish? (y/n)").lower()
         if confirm == "y":
             self.user_repo.delete(user_id)
-            ConsoleIO.show_message(f"Пользователь '{user.username}' успешно удален.")
+            ConsoleIO.show_message(f"Foydalanuvchi '{user.username}' muvaffaqiyatli o'chirildi.")
         else:
-            ConsoleIO.show_status("Удаление отменено.", "info")
-        input("Нажмите Enter...")
+            ConsoleIO.show_status("O'chirish bekor qilindi.", "info")
+        input("Enter tugmasini bosing...")
 
-    @log_action(action_description="Сброс пароля пользователя")
+    @log_action(action_description="Foydalanuvchi parolini qayta tiklash")
     def _reset_password(self):
-        ConsoleIO.show_header("Сброс пароля")
+        ConsoleIO.show_header("Parolni qayta tiklash")
         users = self.user_repo.get_all()
         
         if not users:
-            ConsoleIO.show_warning("Пользователи не найдены.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Foydalanuvchilar topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
-        headers = ["ID", "Роль", "Имя пользователя", "Полное имя"]
-        role_names = {"Admin": "Администратор", "Teacher": "Учитель", "Student": "Студент"}
+        headers = ["ID", "Rol", "Foydalanuvchi nomi", "To'liq ism"]
+        role_names = {"Admin": "Administrator", "Teacher": "O'qituvchi", "Student": "Talaba"}
         data = [[u.id, role_names.get(u.role, u.role), u.username, u.full_name] for u in users]
         ConsoleIO.draw_table(headers, data)
 
-        user_id = ConsoleIO.get_input("Введите ID пользователя")
+        user_id = ConsoleIO.get_input("Foydalanuvchi ID kiriting")
         user = self.user_repo.get_by_id(user_id)
 
         if not user:
-            ConsoleIO.show_error(f"Пользователь с ID {user_id} не найден.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error(f"ID {user_id} bo'lgan foydalanuvchi topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
-        new_password = ConsoleIO.get_input("Введите новый пароль")
-        # При сбросе пароля устанавливаем флаг needs_password_change
+        new_password = ConsoleIO.get_input("Yangi parol kiriting")
+        # Parolni qayta tiklashda needs_password_change flagini o'rnatamiz
         self.user_repo.update_password(user_id, new_password, needs_change=True)
-        ConsoleIO.show_message(f"Пароль сброшен для пользователя '{user.username}'. Пользователь должен изменить пароль при следующем входе.")
-        input("Нажмите Enter...")
+        ConsoleIO.show_message(f"Foydalanuvchi '{user.username}' uchun parol qayta tiklandi. Foydalanuvchi keyingi kirishda parolni o'zgartirishi kerak.")
+        input("Enter tugmasini bosing...")
 
-    @log_action(action_description="Просмотр глобальной статистики")
+    @log_action(action_description="Global statistikani ko'rish")
     def _global_stats(self):
-        ConsoleIO.show_header("Панель глобальной статистики")
+        ConsoleIO.show_header("Global statistika paneli")
         
         if not self.grade_repo:
-            ConsoleIO.show_warning("Репозиторий оценок недоступен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Baholar repozitoriyasi mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
         stats = self.analytics.get_system_summary(self.user_repo, self.grade_repo)
         
-        print(f"\n{'Метрика':<30} | {'Значение':<15}")
+        print(f"\n{'Metrika':<30} | {'Qiymat':<15}")
         print("-" * 50)
-        print(f"{'Всего пользователей':<30} | {stats['total_users']:<15}")
-        print(f"{'Количество студентов':<30} | {stats['students_count']:<15}")
-        print(f"{'Средний балл (школа)':<30} | {stats['avg_score']:<15}")
+        print(f"{'Jami foydalanuvchilar':<30} | {stats['total_users']:<15}")
+        print(f"{'Talabalar soni':<30} | {stats['students_count']:<15}")
+        ortacha_baho = "O'rtacha baho (maktab)"
+        print(f"{ortacha_baho:<30} | {stats['avg_score']:<15}")
         
-        input("\nНажмите Enter для возврата...")
+        input("\nQaytish uchun Enter tugmasini bosing...")
 
-    @log_action(action_description="Просмотр системных логов")
+    @log_action(action_description="Tizim loglarini ko'rish")
     def _view_logs(self):
-        ConsoleIO.show_header("Системные логи (Аудит)")
+        ConsoleIO.show_header("Tizim loglari (Audit)")
         
-        filter_username = ConsoleIO.get_input("Фильтр по имени пользователя (или нажмите Enter для всех)")
+        filter_username = ConsoleIO.get_input("Foydalanuvchi nomi bo'yicha filtrlash (yoki barchasi uchun Enter bosing)")
         filter_username = filter_username.strip() if filter_username else None
 
         try:
@@ -631,72 +632,72 @@ class AdminController:
                 logs = f.readlines()
                 
             if not logs:
-                ConsoleIO.show_warning("Логи пусты.")
-                input("\nНажмите Enter для возврата...")
+                ConsoleIO.show_warning("Loglar bo'sh.")
+                input("\nQaytish uchun Enter tugmasini bosing...")
                 return
 
-            # Фильтрация по username
+            # Username bo'yicha filtrlash
             if filter_username:
                 logs = [line for line in logs if f"User: {filter_username}" in line]
                 if not logs:
-                    ConsoleIO.show_warning(f"Логи для пользователя '{filter_username}' не найдены.")
-                    input("\nНажмите Enter для возврата...")
+                    ConsoleIO.show_warning(f"Foydalanuvchi '{filter_username}' uchun loglar topilmadi.")
+                    input("\nQaytish uchun Enter tugmasini bosing...")
                     return
 
-            # Показываем последние 50 записей
+            # Oxirgi 50 yozuvni ko'rsatamiz
             display_logs = logs[-50:] if len(logs) > 50 else logs
             
-            print(f"\n{'Время':<20} | {'Пользователь':<20} | {'Действие'}")
+            print(f"\n{'Vaqt':<20} | {'Foydalanuvchi':<20} | {'Harakat'}")
             print("-" * 80)
             for line in display_logs:
                 line = line.strip()
                 if line:
-                    # Парсим строку лога [timestamp] User: username | Action: action
-                    # Формат: [2026-01-26 02:31:57] User: admin | Action: Просмотр списка пользователей
+                    # Log qatorini tahlil qilamiz [timestamp] User: username | Action: action
+                    # Format: [2026-01-26 02:31:57] User: admin | Action: Foydalanuvchilar ro'yxatini ko'rish
                     if " | " in line:
-                        # Извлекаем время из начала строки
+                        # Qator boshidan vaqtni ajratamiz
                         time_part = ""
                         if line.startswith("[") and "]" in line:
                             time_end = line.index("]")
                             time_part = line[1:time_end].strip()
-                            # Убираем время из строки для дальнейшего парсинга
+                            # Keyingi tahlil uchun vaqtni qatordan olib tashlaymiz
                             line = line[time_end + 1:].strip()
                         
-                        # Теперь парсим оставшуюся часть
+                        # Endi qolgan qismni tahlil qilamiz
                         parts = line.split(" | ")
                         
-                        # Извлекаем пользователя
-                        user_part = "Неизвестно"
+                        # Foydalanuvchini ajratamiz
+                        user_part = "Noma'lum"
                         for part in parts:
                             if "User: " in part:
                                 user_part = part.replace("User: ", "").strip()
                                 break
                         
-                        # Извлекаем действие
-                        action_part = "Неизвестно"
+                        # Harakatni ajratamiz
+                        action_part = "Noma'lum"
                         for part in parts:
                             if "Action: " in part:
                                 action_part = part.replace("Action: ", "").strip()
                                 break
                         
-                        # Выводим только извлеченные компоненты
+                        # Faqat ajratilgan komponentlarni chiqaramiz
                         print(f"{time_part:<20} | {user_part:<20} | {action_part}")
                 else:
                         print(line)
         except FileNotFoundError:
-            ConsoleIO.show_error("Файл logs.txt не найден.")
+            ConsoleIO.show_error("logs.txt fayli topilmadi.")
         
-        input("\nНажмите Enter для возврата...")
+        input("\nQaytish uchun Enter tugmasini bosing...")
 
-    @log_action(action_description="Создание резервной копии базы данных")
+    @log_action(action_description="Ma'lumotlar bazasining zaxira nusxasini yaratish")
     def _database_backup(self):
-        ConsoleIO.show_header("Резервное копирование базы данных")
+        ConsoleIO.show_header("Ma'lumotlar bazasini zaxiralash")
         
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
         backup_dir = f"backups/{timestamp}"
         os.makedirs(backup_dir, exist_ok=True)
 
-        # Копируем все JSON файлы из data/
+        # data/ dan barcha JSON fayllarni ko'chiramiz
         data_files = ["users.json", "grades.json", "attendance.json", 
                      "groups.json", "subjects.json", "announcements.json"]
         copied_files = []
@@ -709,198 +710,198 @@ class AdminController:
                 copied_files.append(filename)
 
         if copied_files:
-            ConsoleIO.show_message(f"Резервная копия успешно создана в: {backup_dir}")
-            ConsoleIO.show_status(f"Файлы скопированы: {', '.join(copied_files)}", "info")
+            ConsoleIO.show_message(f"Zaxira nusxasi muvaffaqiyatli yaratildi: {backup_dir}")
+            ConsoleIO.show_status(f"Fayllar ko'chirildi: {', '.join(copied_files)}", "info")
         else:
-            ConsoleIO.show_warning("Файлы данных для резервного копирования не найдены.")
+            ConsoleIO.show_warning("Zaxiralash uchun ma'lumotlar fayllari topilmadi.")
         
-        input("Нажмите Enter...")
+        input("Enter tugmasini bosing...")
 
     def _manage_groups(self):
-        """CRUD для групп"""
+        """Guruhlar uchun CRUD"""
         if not self.group_repo:
-            ConsoleIO.show_error("Репозиторий групп недоступен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Guruhlar repozitoriyasi mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header("Управление группами")
-            print("1. Список групп")
-            print("2. Создать группу")
-            print("3. Удалить группу")
-            print("0. Назад")
+            ConsoleIO.show_header("Guruhlarni boshqarish")
+            print("1. Guruhlar ro'yxati")
+            print("2. Guruh yaratish")
+            print("3. Guruhni o'chirish")
+            print("0. Orqaga")
 
-            choice = ConsoleIO.get_input("Выберите опцию")
+            choice = ConsoleIO.get_input("Variantni tanlang")
             
             if choice == "1":
                 groups = self.group_repo.get_all()
                 if groups:
-                    headers = ["ID", "Название", "Предметов в плане"]
+                    headers = ["ID", "Nomi", "Rejadagi fanlar"]
                     data = []
                     for g in groups:
                         subject_count = len(g.curriculum_subject_ids)
-                        data.append([g.id, g.name, f"{subject_count} предметов"])
+                        data.append([g.id, g.name, f"{subject_count} fanlar"])
                     ConsoleIO.draw_table(headers, data)
                 else:
-                    ConsoleIO.show_warning("Группы не найдены.")
-                input("\nНажмите Enter...")
+                    ConsoleIO.show_warning("Guruhlar topilmadi.")
+                input("\nEnter tugmasini bosing...")
             
             elif choice == "2":
-                name = ConsoleIO.get_input("Название группы")
+                name = ConsoleIO.get_input("Guruh nomi")
                 if name:
                     groups = self.group_repo.get_all()
                     max_id = max([g.id for g in groups]) if groups else 0
                     from domain.group import Group
                     new_group = Group(group_id=max_id + 1, name=name, curriculum_subject_ids=[])
                     self.group_repo.add(new_group)
-                    ConsoleIO.show_message(f"Группа '{name}' успешно создана.")
-                input("Нажмите Enter...")
+                    ConsoleIO.show_message(f"Guruh '{name}' muvaffaqiyatli yaratildi.")
+                input("Enter tugmasini bosing...")
             
             elif choice == "3":
                 groups = self.group_repo.get_all()
                 if groups:
-                    headers = ["ID", "Название"]
+                    headers = ["ID", "Nomi"]
                     data = [[g.id, g.name] for g in groups]
                     ConsoleIO.draw_table(headers, data)
-                    group_id = ConsoleIO.get_input("Введите ID группы для удаления")
+                    group_id = ConsoleIO.get_input("O'chirish uchun guruh ID kiriting")
                     
-                    # Валидация: проверка существования группы
+                    # Validatsiya: guruh mavjudligini tekshirish
                     if group_id and group_id.isdigit():
                         group_to_delete = self.group_repo.get_by_id(group_id)
                         if not group_to_delete:
-                            ConsoleIO.show_error(f"Группа с ID {group_id} не существует!")
-                            input("Нажмите Enter...")
+                            ConsoleIO.show_error(f"ID {group_id} bo'lgan guruh mavjud emas!")
+                            input("Enter tugmasini bosing...")
                             continue
                         
-                        if ConsoleIO.confirm_action(f"Удалить группу '{group_to_delete.name}' (ID: {group_id}: {group_to_delete.name})?"):
+                        if ConsoleIO.confirm_action(f"Guruhni '{group_to_delete.name}' (ID: {group_id}: {group_to_delete.name}) o'chirish?"):
                             self.group_repo.delete(group_id)
-                            ConsoleIO.show_message("Группа удалена.")
+                            ConsoleIO.show_message("Guruh o'chirildi.")
                     else:
-                        ConsoleIO.show_error("Неверный ID группы. Пожалуйста, введите число.")
+                        ConsoleIO.show_error("Noto'g'ri guruh ID. Iltimos, raqam kiriting.")
                 else:
-                    ConsoleIO.show_warning("Нет групп для удаления.")
-                input("Нажмите Enter...")
+                    ConsoleIO.show_warning("O'chirish uchun guruhlar yo'q.")
+                input("Enter tugmasini bosing...")
             
             elif choice == "0":
                 break
 
     def _manage_subjects(self):
-        """CRUD для предметов"""
+        """Fanlar uchun CRUD"""
         if not self.subject_repo:
-            ConsoleIO.show_error("Репозиторий предметов недоступен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Fanlar repozitoriyasi mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header("Управление предметами")
-            print("1. Список предметов")
-            print("2. Создать предмет")
-            print("3. Удалить предмет")
-            print("0. Назад")
+            ConsoleIO.show_header("Fanlarni boshqarish")
+            print("1. Fanlar ro'yxati")
+            print("2. Fan yaratish")
+            print("3. Fanni o'chirish")
+            print("0. Orqaga")
 
-            choice = ConsoleIO.get_input("Выберите опцию")
+            choice = ConsoleIO.get_input("Variantni tanlang")
             
             if choice == "1":
                 subjects = self.subject_repo.get_all()
                 if subjects:
-                    headers = ["ID", "Название"]
+                    headers = ["ID", "Nomi"]
                     data = [[s.id, s.name] for s in subjects]
                     ConsoleIO.draw_table(headers, data)
                 else:
-                    ConsoleIO.show_warning("Предметы не найдены.")
-                input("\nНажмите Enter...")
+                    ConsoleIO.show_warning("Fanlar topilmadi.")
+                input("\nEnter tugmasini bosing...")
             
             elif choice == "2":
-                name = ConsoleIO.get_input("Название предмета")
+                name = ConsoleIO.get_input("Fan nomi")
                 if name:
                     subjects = self.subject_repo.get_all()
                     max_id = max([s.id for s in subjects]) if subjects else 0
                     from domain.subject import Subject
                     new_subject = Subject(subject_id=max_id + 1, name=name)
                     self.subject_repo.add(new_subject)
-                    ConsoleIO.show_message(f"Предмет '{name}' успешно создан.")
-                input("Нажмите Enter...")
+                    ConsoleIO.show_message(f"Fan '{name}' muvaffaqiyatli yaratildi.")
+                input("Enter tugmasini bosing...")
             
             elif choice == "3":
                 subjects = self.subject_repo.get_all()
                 if subjects:
-                    headers = ["ID", "Название"]
+                    headers = ["ID", "Nomi"]
                     data = [[s.id, s.name] for s in subjects]
                     ConsoleIO.draw_table(headers, data)
-                    subject_id = ConsoleIO.get_input("Введите ID предмета для удаления")
+                    subject_id = ConsoleIO.get_input("O'chirish uchun fan ID kiriting")
                     
-                    # Валидация: проверка существования предмета
+                    # Validatsiya: fan mavjudligini tekshirish
                     if subject_id and subject_id.isdigit():
                         subject_to_delete = self.subject_repo.get_by_id(subject_id)
                         if not subject_to_delete:
-                            ConsoleIO.show_error(f"Предмет с ID {subject_id} не существует!")
+                            ConsoleIO.show_error(f"ID {subject_id} bo'lgan fan mavjud emas!")
                             subjects_list = ", ".join([f"{s.id}: {s.name}" for s in subjects])
-                            ConsoleIO.show_status(f"Доступные предметы: {subjects_list}", "info")
-                            input("Нажмите Enter...")
+                            ConsoleIO.show_status(f"Mavjud fanlar: {subjects_list}", "info")
+                            input("Enter tugmasini bosing...")
                             continue
                         
-                        if ConsoleIO.confirm_action(f"Удалить предмет '{subject_to_delete.name}' (ID: {subject_id}: {subject_to_delete.name})?"):
+                        if ConsoleIO.confirm_action(f"Fanni '{subject_to_delete.name}' (ID: {subject_id}: {subject_to_delete.name}) o'chirish?"):
                             self.subject_repo.delete(subject_id)
-                            ConsoleIO.show_message("Предмет удален.")
+                            ConsoleIO.show_message("Fan o'chirildi.")
                     else:
-                        ConsoleIO.show_error("Неверный ID предмета. Пожалуйста, введите число.")
+                        ConsoleIO.show_error("Noto'g'ri fan ID. Iltimos, raqam kiriting.")
                 else:
-                    ConsoleIO.show_warning("Нет предметов для удаления.")
-                input("Нажмите Enter...")
+                    ConsoleIO.show_warning("O'chirish uchun fanlar yo'q.")
+                input("Enter tugmasini bosing...")
             
             elif choice == "0":
                 break
 
     def _manage_curriculum(self):
-        """Управление учебными планами (назначение предметов группам)"""
+        """O'quv rejalarini boshqarish (fanlarni guruhlarga tayinlash)"""
         if not self.group_repo or not self.subject_repo:
-            ConsoleIO.show_error("Репозитории недоступны.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("Repozitoriyalar mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Выбор группы
+        # Guruhni tanlash
         groups = self.group_repo.get_all()
         if not groups:
-            ConsoleIO.show_warning("Группы не найдены. Сначала создайте группы.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Guruhlar topilmadi. Avval guruhlar yarating.")
+            input("Enter tugmasini bosing...")
             return
 
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header("Управление учебными планами")
+            ConsoleIO.show_header("O'quv rejalarini boshqarish")
             
-            headers = ["ID", "Название"]
+            headers = ["ID", "Nomi"]
             data = [[g.id, g.name] for g in groups]
             ConsoleIO.draw_table(headers, data)
             
-            group_id = ConsoleIO.get_input("Выберите ID группы (или '0' для возврата)")
+            group_id = ConsoleIO.get_input("Guruh ID tanlang (yoki qaytish uchun '0')")
             
             if group_id == "0":
                 break
             
-            # Валидация: проверка существования группы
+            # Validatsiya: guruh mavjudligini tekshirish
             if not group_id or not group_id.isdigit():
-                ConsoleIO.show_error("Неверный ID группы. Пожалуйста, введите число.")
-                input("Нажмите Enter...")
+                ConsoleIO.show_error("Noto'g'ri guruh ID. Iltimos, raqam kiriting.")
+                input("Enter tugmasini bosing...")
                 continue
             
             group = self.group_repo.get_by_id(group_id)
             
             if not group:
-                ConsoleIO.show_error(f"Группа с ID {group_id} не существует!")
+                ConsoleIO.show_error(f"ID {group_id} bo'lgan guruh mavjud emas!")
                 groups_list = ", ".join([f"{g.id}: {g.name}" for g in groups])
-                ConsoleIO.show_status(f"Доступные группы: {groups_list}", "info")
-                input("Нажмите Enter...")
+                ConsoleIO.show_status(f"Mavjud guruhlar: {groups_list}", "info")
+                input("Enter tugmasini bosing...")
                 continue
 
-            # Управление учебным планом для выбранной группы
+            # Tanlangan guruh uchun o'quv rejasini boshqarish
             while True:
                 ConsoleIO.clear_screen()
-                ConsoleIO.show_header(f"Учебный план для группы: {group.name}")
+                ConsoleIO.show_header(f"Guruh uchun o'quv rejasi: {group.name}")
                 
-                # Показываем текущие предметы в плане
+                # Rejadagi joriy fanlarni ko'rsatamiz
                 current_subjects = []
                 all_subjects = self.subject_repo.get_all()
                 for subj_id in group.curriculum_subject_ids:
@@ -909,133 +910,133 @@ class AdminController:
                         current_subjects.append(subj)
                 
                 if current_subjects:
-                    print("\nТекущие предметы в учебном плане:")
-                    headers = ["ID", "Название"]
+                    print("\nO'quv rejasidagi joriy fanlar:")
+                    headers = ["ID", "Nomi"]
                     data = [[s.id, s.name] for s in current_subjects]
                     ConsoleIO.draw_table(headers, data)
                 else:
-                    ConsoleIO.show_warning("В учебном плане пока нет предметов.")
+                    ConsoleIO.show_warning("O'quv rejasida hali fanlar yo'q.")
                 
-                print("\n1. Добавить предмет в учебный план")
-                print("2. Удалить предмет из учебного плана")
-                print("0. Назад")
+                print("\n1. O'quv rejasiga fan qo'shish")
+                print("2. O'quv rejasidan fanni olib tashlash")
+                print("0. Orqaga")
                 
-                choice = ConsoleIO.get_input("Выберите опцию")
+                choice = ConsoleIO.get_input("Variantni tanlang")
                 
                 if choice == "1":
-                    # Показываем все доступные предметы (которые еще не в плане)
+                    # Barcha mavjud fanlarni ko'rsatamiz (rejada hali yo'q)
                     available_subjects = [s for s in all_subjects if s.id not in group.curriculum_subject_ids]
                     if available_subjects:
                         ConsoleIO.clear_screen()
-                        ConsoleIO.show_header("Добавление предмета в учебный план")
-                        print("\nДоступные предметы для добавления:")
-                        headers = ["ID", "Название"]
+                        ConsoleIO.show_header("O'quv rejasiga fan qo'shish")
+                        print("\nQo'shish uchun mavjud fanlar:")
+                        headers = ["ID", "Nomi"]
                         data = [[s.id, s.name] for s in available_subjects]
                         ConsoleIO.draw_table(headers, data)
-                        subject_id = ConsoleIO.get_input("Введите ID предмета для добавления")
+                        subject_id = ConsoleIO.get_input("Qo'shish uchun fan ID kiriting")
                         
-                        # Валидация: проверка существования предмета
+                        # Validatsiya: fan mavjudligini tekshirish
                         if subject_id and subject_id.isdigit():
                             subject_id_int = int(subject_id)
                             subject_to_add = self.subject_repo.get_by_id(subject_id_int)
                             
                             if not subject_to_add:
-                                ConsoleIO.show_error(f"Предмет с ID {subject_id} не существует!")
+                                ConsoleIO.show_error(f"ID {subject_id} bo'lgan fan mavjud emas!")
                                 subjects_list = ", ".join([f"{s.id}: {s.name}" for s in available_subjects])
-                                ConsoleIO.show_status(f"Доступные предметы: {subjects_list}", "info")
-                                input("Нажмите Enter...")
+                                ConsoleIO.show_status(f"Mavjud fanlar: {subjects_list}", "info")
+                                input("Enter tugmasini bosing...")
                                 continue
                             
                             if subject_id_int not in group.curriculum_subject_ids:
                                 group.curriculum_subject_ids.append(subject_id_int)
                                 self.group_repo.update(group)
-                                ConsoleIO.show_message(f"Предмет '{subject_to_add.name}' добавлен в учебный план.")
+                                ConsoleIO.show_message(f"Fan '{subject_to_add.name}' o'quv rejasiga qo'shildi.")
                             else:
-                                ConsoleIO.show_error("Предмет уже в учебном плане.")
+                                ConsoleIO.show_error("Fan allaqachon o'quv rejasida.")
                         else:
-                            ConsoleIO.show_error("Неверный ID предмета. Пожалуйста, введите число.")
+                            ConsoleIO.show_error("Noto'g'ri fan ID. Iltimos, raqam kiriting.")
                     else:
-                        ConsoleIO.show_warning("Нет доступных предметов для добавления.")
-                    input("Нажмите Enter...")
+                        ConsoleIO.show_warning("Qo'shish uchun mavjud fanlar yo'q.")
+                    input("Enter tugmasini bosing...")
                 
                 elif choice == "2":
                     if current_subjects:
-                        headers = ["ID", "Название"]
+                        headers = ["ID", "Nomi"]
                         data = [[s.id, s.name] for s in current_subjects]
                         ConsoleIO.draw_table(headers, data)
-                        subject_id = ConsoleIO.get_input("Введите ID предмета для удаления")
+                        subject_id = ConsoleIO.get_input("O'chirish uchun fan ID kiriting")
                         
-                        # Валидация: проверка существования предмета в curriculum
+                        # Validatsiya: fanning rejada mavjudligini tekshirish
                         if subject_id and subject_id.isdigit():
                             subject_id_int = int(subject_id)
                             subject_to_remove = self.subject_repo.get_by_id(subject_id_int)
                             
                             if not subject_to_remove:
-                                ConsoleIO.show_error(f"Предмет с ID {subject_id} не существует!")
+                                ConsoleIO.show_error(f"ID {subject_id} bo'lgan fan mavjud emas!")
                                 subjects_list = ", ".join([f"{s.id}: {s.name}" for s in current_subjects])
-                                ConsoleIO.show_status(f"Доступные предметы в учебном плане: {subjects_list}", "info")
-                                input("Нажмите Enter...")
+                                ConsoleIO.show_status(f"O'quv rejasidagi mavjud fanlar: {subjects_list}", "info")
+                                input("Enter tugmasini bosing...")
                                 continue
                             
                             if subject_id_int in group.curriculum_subject_ids:
                                 group.curriculum_subject_ids.remove(subject_id_int)
                                 self.group_repo.update(group)
-                                ConsoleIO.show_message(f"Предмет '{subject_to_remove.name}' удален из учебного плана.")
+                                ConsoleIO.show_message(f"Fan '{subject_to_remove.name}' o'quv rejasidan olib tashlandi.")
                             else:
-                                ConsoleIO.show_error(f"Предмет с ID {subject_id} не входит в учебный план этой группы.")
+                                ConsoleIO.show_error(f"ID {subject_id} bo'lgan fan bu guruhning o'quv rejasiga kirmaydi.")
                                 current_subjects_names = []
                                 for subj_id in group.curriculum_subject_ids:
                                     subj = self.subject_repo.get_by_id(subj_id)
                                     if subj:
                                         current_subjects_names.append(f"{subj.id}: {subj.name}")
-                                subjects_list = ", ".join(current_subjects_names) if current_subjects_names else "нет"
-                                ConsoleIO.show_status(f"Текущие предметы в учебном плане: {subjects_list}", "info")
+                                subjects_list = ", ".join(current_subjects_names) if current_subjects_names else "yo'q"
+                                ConsoleIO.show_status(f"O'quv rejasidagi joriy fanlar: {subjects_list}", "info")
                         else:
-                            ConsoleIO.show_error("Неверный ID предмета. Пожалуйста, введите число.")
+                            ConsoleIO.show_error("Noto'g'ri fan ID. Iltimos, raqam kiriting.")
                     else:
-                        ConsoleIO.show_warning("Нет предметов для удаления.")
-                    input("Нажмите Enter...")
+                        ConsoleIO.show_warning("O'chirish uchun fanlar yo'q.")
+                    input("Enter tugmasini bosing...")
                 
                 elif choice == "0":
                     break
 
     def _manage_notice_board(self):
-        """Управление доской объявлений"""
+        """E'lonlar doskasini boshqarish"""
         if not self.announcement_repo:
-            ConsoleIO.show_error("Репозиторий объявлений недоступен.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_error("E'lonlar repozitoriyasi mavjud emas.")
+            input("Enter tugmasini bosing...")
             return
 
         while True:
             ConsoleIO.clear_screen()
-            ConsoleIO.show_header("Управление доской объявлений")
-            print("1. Просмотр объявлений")
-            print("2. Создать объявление")
-            print("3. Удалить объявление")
-            print("0. Назад")
+            ConsoleIO.show_header("E'lonlar doskasini boshqarish")
+            print("1. E'lonlarni ko'rish")
+            print("2. E'lon yaratish")
+            print("3. E'lonni o'chirish")
+            print("0. Orqaga")
 
-            choice = ConsoleIO.get_input("Выберите опцию")
+            choice = ConsoleIO.get_input("Variantni tanlang")
             
             if choice == "1":
                 announcements = self.announcement_repo.get_all()
                 if announcements:
-                    headers = ["ID", "Сообщение", "Автор", "Дата"]
+                    headers = ["ID", "Xabar", "Muallif", "Sana"]
                     data = [[a.id, a.message[:50] + "..." if len(a.message) > 50 else a.message, 
                             a.author, a.date] for a in announcements]
                     ConsoleIO.draw_table(headers, data)
                 else:
-                    ConsoleIO.show_warning("Объявления не найдены.")
-                input("\nНажмите Enter...")
+                    ConsoleIO.show_warning("E'lonlar topilmadi.")
+                input("\nEnter tugmasini bosing...")
             
             elif choice == "2":
-                message = ConsoleIO.get_input("Текст объявления")
+                message = ConsoleIO.get_input("E'lon matni")
                 if message:
-                    # Очищаем сообщение от проблемных символов
+                    # Xabarni muammali belgilardan tozalaymiz
                     try:
-                        # Проверяем, что сообщение можно закодировать в UTF-8
+                        # Xabarni UTF-8 ga kodlash mumkinligini tekshiramiz
                         message.encode('utf-8')
                     except UnicodeEncodeError:
-                        # Если есть проблема, заменяем проблемные символы
+                        # Agar muammo bo'lsa, muammali belgilarni almashtiramiz
                         message = message.encode('utf-8', errors='replace').decode('utf-8')
                     
                     announcements = self.announcement_repo.get_all()
@@ -1043,77 +1044,77 @@ class AdminController:
                     from domain.announcement import Announcement
                     new_announcement = Announcement(announcement_id=max_id + 1, message=message, author=self.current_user.full_name)
                     self.announcement_repo.add(new_announcement)
-                    ConsoleIO.show_message("Объявление успешно создано.")
-                input("Нажмите Enter...")
+                    ConsoleIO.show_message("E'lon muvaffaqiyatli yaratildi.")
+                input("Enter tugmasini bosing...")
             
             elif choice == "3":
                 announcements = self.announcement_repo.get_all()
                 if announcements:
-                    headers = ["ID", "Сообщение", "Автор"]
+                    headers = ["ID", "Xabar", "Muallif"]
                     data = [[a.id, a.message[:40] + "...", a.author] for a in announcements]
                     ConsoleIO.draw_table(headers, data)
-                    ann_id = ConsoleIO.get_input("Введите ID объявления для удаления")
-                    if ConsoleIO.confirm_action(f"Удалить объявление с ID {ann_id}?"):
+                    ann_id = ConsoleIO.get_input("O'chirish uchun e'lon ID kiriting")
+                    if ConsoleIO.confirm_action(f"ID {ann_id} bo'lgan e'lonni o'chirish?"):
                         self.announcement_repo.delete(ann_id)
-                        ConsoleIO.show_message("Объявление удалено.")
+                        ConsoleIO.show_message("E'lon o'chirildi.")
                 else:
-                    ConsoleIO.show_warning("Нет объявлений для удаления.")
-                input("Нажмите Enter...")
+                    ConsoleIO.show_warning("O'chirish uchun e'lonlar yo'q.")
+                input("Enter tugmasini bosing...")
             
             elif choice == "0":
                 break
 
-    @log_action(action_description="Миграция паролей в хешированный формат")
+    @log_action(action_description="Parollarni xeshli formatga o'tkazish")
     def _migrate_passwords(self):
-        """Миграция всех паролей в хешированные (одна операция для всех пользователей)"""
-        ConsoleIO.show_header("Миграция паролей в хешированный формат")
+        """Barcha parollarni xeshli formatga o'tkazish (barcha foydalanuvchilar uchun bitta operatsiya)"""
+        ConsoleIO.show_header("Parollarni xeshli formatga o'tkazish")
         
         users = self.user_repo.get_all()
         if not users:
-            ConsoleIO.show_warning("Пользователи не найдены.")
-            input("Нажмите Enter...")
+            ConsoleIO.show_warning("Foydalanuvchilar topilmadi.")
+            input("Enter tugmasini bosing...")
             return
 
-        # Подсчитываем, сколько паролей нужно мигрировать
+        # Qancha parolni migratsiya qilish kerakligini hisoblaymiz
         unhashed_count = sum(1 for u in users if not u.is_password_hashed())
         
         if unhashed_count == 0:
-            ConsoleIO.show_message("Все пароли уже хешированы!")
-            input("Нажмите Enter...")
+            ConsoleIO.show_message("Barcha parollar allaqachon xeshlangan!")
+            input("Enter tugmasini bosing...")
             return
 
-        ConsoleIO.show_status(f"Найдено {unhashed_count} пользователей с нехешированными паролями.", "info")
-        ConsoleIO.show_status(f"Всего пользователей: {len(users)}", "info")
+        ConsoleIO.show_status(f"Xeshlanmagan parolli {unhashed_count} ta foydalanuvchi topildi.", "info")
+        ConsoleIO.show_status(f"Jami foydalanuvchilar: {len(users)}", "info")
         
-        if not ConsoleIO.confirm_action(f"Мигрировать {unhashed_count} паролей в хешированный формат?"):
-            ConsoleIO.show_status("Миграция отменена.", "info")
-            input("Нажмите Enter...")
+        if not ConsoleIO.confirm_action(f"{unhashed_count} ta parolni xeshli formatga o'tkazish?"):
+            ConsoleIO.show_status("Migratsiya bekor qilindi.", "info")
+            input("Enter tugmasini bosing...")
             return
 
-        # Мигрируем пароли
+        # Parollarni migratsiya qilamiz
         migrated = 0
         raw_data = self.user_repo._load_raw_data()
         for user in users:
             if not user.is_password_hashed():
-                # Получаем текущий пароль (не хешированный)
+                # Joriy parolni olamiz (xeshlanmagan)
                 current_password = user.get_password_hash()
-                # Хешируем его
+                # Uni xeshlaymiz
                 hashed_password = User.hash_password(current_password)
-                # Обновляем в данных
+                # Ma'lumotlarda yangilaymiz
                 for item in raw_data:
                     if str(item['id']) == str(user.id):
                         item['password_hash'] = hashed_password
-                        # Удаляем старое поле password, если есть
+                        # Eski password maydonini o'chiramiz, agar mavjud bo'lsa
                         if 'password' in item:
                             del item['password']
                         break
                 migrated += 1
 
-        # Сохраняем все изменения
+        # Barcha o'zgarishlarni saqlaymiz
         with open(self.user_repo.file_path, "w", encoding="utf-8") as f:
             import json
             json.dump(raw_data, f, indent=4, ensure_ascii=False)
 
-        ConsoleIO.show_message(f"Успешно мигрировано {migrated} паролей в хешированный формат!")
-        ConsoleIO.show_status("Все пароли теперь безопасно хешированы.", "ok")
-        input("Нажмите Enter...")
+        ConsoleIO.show_message(f"{migrated} ta parol muvaffaqiyatli xeshli formatga o'tkazildi!")
+        ConsoleIO.show_status("Barcha parollar endi xavfsiz xeshlangan.", "ok")
+        input("Enter tugmasini bosing...")
